@@ -58,66 +58,54 @@ Object.assign(patterns,{
 // b: breathe; r: answer; l: lift; h: settle. Only the last eligible chord changes.
 const cell=(name,steps,kind='pick')=>({name,kind,steps:steps.split(' ')});
 Object.assign(patterns,{
- air:cell('慢速順撥','T · 1 · 2 · 3 ·'),
- sway:cell('低音與和音','T · 1+2+3 · T · 1+2+3 ·'),
- space:cell('低音後留白','T · 1+2+3 · · · · ·'),
- hold:cell('合撥延音','T+1+2+3 · · · · · · ·'),
- late:cell('先低音後順撥','T · 1 2 T · 1 2'),
- early:cell('順撥後停半拍','T 1 2 · T 1 2 ·'),
- high:cell('高低合撥','T+3 · 1+2 · T+3 · 1+2 ·'),
- softDown:cell('慢速回落','T · 3 · 2 · 1 ·'),
- fall:cell('往返分解','T 1 2 1 3 1 2 1'),
- rise:cell('順序分解','T 1 2 3 T 1 2 3'),
- down:cell('高音下行','T 3 2 1 T 3 2 1'),
- arch:cell('上行接下行','T 1 2 3 T 3 2 1'),
- curve:cell('順撥折返','T 1 2 3 2 1 · ·'),
- ring:cell('合撥後分解','T+3 1 2 1 T+3 1 2 1'),
- gentle:cell('合撥後留白','T+3 1 2 · T+3 1 2 ·'),
- steady:cell('兩拍往返','T 1 2 1 T 1 2 1'),
- echo:cell('低音後回落','T · 3 2 1 · 2 1'),
+ rise:cell('A 順撥','T 1 2 3 T 1 2 3'),
+ sway:cell('B 低音後合撥','T · 1+2+3 · T · 1+2+3 ·'),
+ steady:cell('C 兩拍往返','T 1 2 1 T 1 2 1'),
+ fall:cell('D 四拍往返','T 1 2 1 3 1 2 1'),
+ ring:cell('E 高低合撥','T+3 1 2 1 T+3 1 2 1'),
  lift:cell('下掃與輕上掃','↓ · ↓ ↑ ↓ · ↓ ·','strum'),
  lean:cell('末拍輕上掃','↓ · ↓ · ↓ · ↓ ↑','strum'),
  folk:cell('民謠切分','↓ · ↓ ↑ · ↑ ↓ ↑','strum')
 });
 const arrangements46={
  'misunderstanding':[
- 'air curve half lean 4b','air fall half lift 4r 8b 13l','high arch quarter eighth 4b 8r 12h',
- 'early rise half lift 4b','air curve half lean 4b 9l','high ring quarter eighth 4r 8b 12h','space down single half 2r 5h'],
+ 'rise rise half lean 4b','rise fall half lift 4r 8b 13l','sway ring quarter eighth 4b 8r 12h',
+ 'rise rise half lift 4b','rise fall half lean 4b 9l','sway ring quarter eighth 4r 8b 12h','sway sway single half 2r 5h'],
  'no-full-frontal-v18':[
- 'sway arch single lift 4r','late steady single lean 6r 8b 12l','high ring quarter eighth 4b 8r',
- 'early down half lift 4b','late arch single lift 4b 8r 12l','high ring quarter eighth 4r 8b',
- 'sway gentle half lift 2b 6r 8l','space curve single half 2r 5h'],
+ 'rise rise single lift 4r','sway steady single lean 6r 8b 12l','rise ring quarter eighth 4b 8r',
+ 'rise rise half lift 4b','sway steady single lift 4b 8r 12l','rise ring quarter eighth 4r 8b',
+ 'sway steady half lift 2b 6r 8l','sway sway single half 2r 5h'],
  'baby-pink-v25':[
- 'hold gentle single half','space curve half lean 4r 8b 12l','early rise quarter eighth 4b 9r',
- 'softDown down half lift 3b','space echo half lift 4r 8l','early arch quarter eighth 4b 8r',
- 'sway fall half lift 3b 5l','high ring quarter eighth 4r 9b','hold curve single half 2r 3h'],
+ 'sway sway single half','rise fall half lean 4r 8b 12l','sway rise quarter eighth 4b 9r',
+ 'rise rise half lift 3b','rise fall half lift 4r 8l','sway rise quarter eighth 4b 8r',
+ 'sway steady half lift 3b 5l','sway ring quarter eighth 4r 9b','sway sway single half 2r 3h'],
  'k-king-v28':[
- 'sway rise half lift 4b','sway rise half lift 4b 9r 17h','early arch quarter folk 4b 7l',
- 'early gentle half lift 4b','late steady half lean 4b','sway steady half lean 4r 8l',
- 'early ring quarter eighth 4b 7l','early fall quarter folk 4r 8b 17h','space curve single half 2r 3h'],
+ 'rise rise half lift 4b','sway steady half lift 4b 9r 17h','rise rise quarter folk 4b 7l',
+ 'sway ring half lift 4b','sway steady half lean 4b','sway steady half lean 4r 8l',
+ 'rise ring quarter eighth 4b 7l','rise rise quarter folk 4r 8b 17h','sway sway single half 2r 3h'],
  'closed-eyes-v28':[
- 'air rise half lift 2r','early arch half lean 4b 8l','sway gentle half lift 4b 9r',
- 'space down quarter eighth 5l 9h','sway curve single quarter 4b 8r 10l','space ring quarter folk 4r 8b 18h'],
+ 'rise rise half lift 2r','rise steady half lean 4b 8l','sway steady half lift 4b 9r',
+ 'sway ring quarter eighth 5l 9h','rise rise single quarter 4b 8r 10l','sway ring quarter folk 4r 8b 18h'],
  'beauty-v28':[
- 'air fall half lift 4b','hold gentle single lean 3r 7l 11b','late rise quarter eighth 3b 9r',
- 'air rise half lean 2b','hold echo single lift 3r 7l 11b','late arch quarter eighth 6b 9r',
- 'space gentle single quarter 4r 8l','late ring quarter folk 3r 9b','space curve half half 2h'],
+ 'rise fall half lift 4b','sway steady single lean 3r 7l 11b','rise rise quarter eighth 3b 9r',
+ 'rise rise half lean 2b','sway steady single lift 3r 7l 11b','rise rise quarter eighth 6b 9r',
+ 'sway ring single quarter 4r 8l','rise ring quarter folk 3r 9b','sway sway half half 2h'],
  'monsoon-v28':[
- 'air steady half lift 4b','air fall half folk 4r 8l','early rise quarter eighth 4b 8r',
- 'air curve half lift 4b 8l','early arch quarter folk 4r 8b','space gentle single half 4l',
- 'sway rise half lift 4b 9l','early steady quarter lean 4b 8l','early ring quarter eighth 4r 8h',
- 'space down single half 4b','air curve half lean 2b 4h'],
+ 'rise steady half lift 4b','rise fall half folk 4r 8l','sway rise quarter eighth 4b 8r',
+ 'rise fall half lift 4b 8l','sway rise quarter folk 4r 8b','sway steady single half 4l',
+ 'rise rise half lift 4b 9l','sway rise quarter lean 4b 8l','sway ring quarter eighth 4r 8h',
+ 'sway sway single half 4b','rise rise half lean 2b 4h'],
  'glass-v36':[
- 'space early single half 4b','high gentle half quarter 4b 8r 11h','softDown curve single lift 3b 7l',
- 'air fall single half 2b','high ring quarter eighth 4b 8r 10l','sway arch half lift 4r 7b',
- 'high fall quarter folk 4r 8b 11h'],
+ 'sway sway single half 4b','sway ring half quarter 4b 8r 11h','rise fall single lift 3b 7l',
+ 'rise fall single half 2b','sway ring quarter eighth 4b 8r 10l','rise steady half lift 4r 7b',
+ 'sway ring quarter folk 4r 8b 11h'],
  'old-friend-v44':[
- 'space gentle single half 2r 5h','space arch single lean 4r 8b 16l','sway echo half quarter 6r 8b 16h',
- 'hold curve single half','space curve single lift 4r 8l','sway ring half lift 5r 8b 16h',
- 'hold gentle single half 4l 8r 10h'],
+ 'sway sway single half 2r 5h','sway steady single lean 4r 8b 16l','rise ring half quarter 6r 8b 16h',
+ 'sway sway single half','sway steady single lift 4r 8l','rise ring half lift 5r 8b 16h',
+ 'sway sway single half 4l 8r 10h'],
  'little-white-v45':[
- 'air curve single half 2r 4b','early gentle half lift 4r 8b 16h','hold arch quarter eighth 4r 8b',
- 'early steady half lean 4r 8l','hold rise quarter eighth 4r 8b','hold down quarter lift 4r 8h']
+ 'rise rise single half 2r 4b','rise steady half lift 4r 8b 16h','sway ring quarter eighth 4r 8b',
+ 'rise steady half lean 4r 8l','sway ring quarter eighth 4r 8b','sway ring quarter lift 4r 8h']
 };
 const charts47=Object.fromEntries(Object.entries(arrangements46).map(([id,rows])=>[id,rows.map(row=>{
  const fields=row.split(' '),marks={};
@@ -480,7 +468,7 @@ const help46={
  'monsoon-v28':'主歌每小節一個和弦，分解可以跨四拍。副歌改為兩拍一組，每次換和弦由拇指重新帶入。',
  'glass-v36':'前奏後直接入副歌，先留空間給歌聲。F 到 Fm 時保持低音 F，聽第 3 弦的 A 下行至 A♭。前奏末節只數兩拍。',
  'old-friend-v44':'擴展和弦及轉位較多，先練一拍一換的低音位置。E7 到 E7♭9 保留降九度張力。易版仍有小橫按及跨格，宜慢練。',
- 'little-white-v45':'主歌一的第 4、8、16 小節分別回應、留白和收結。易版副歌以合撥延音為主，中版最後一段從高音往下撥。'
+ 'little-white-v45':'主歌一的第 4、8、16 小節分別回應、留白和收結。易版副歌以合撥延音為主，中版最後一段先合撥低音及高音。'
 };
 function reference46(){
  const a=(url,t)=>'<a href="'+url+'" target="_blank" rel="noopener noreferrer">'+t+'</a>';
@@ -498,16 +486,16 @@ function reference46(){
   'closed-eyes-v28':a('https://polygon.guitars/tabs/鄭中基-閉目入神','Polygon 和弦譜')
  };
  const ref=links[song.id];
- return (help46[song.id]||'')+(ref?'　'+ref:'')+'<br>'+
+ return '易版先練 A 順撥和 B 低音後合撥。A 四拍慢彈 T 1 2 3，兩拍改用 T 1 2 ·，需要高音時把 2 和 3 合撥。中版加入 C 兩拍往返、D 四拍往返和 E 高低合撥。短和弦按譜縮短，一拍只合撥一次。· 表示延音。<br>'+(help46[song.id]||'')+(ref?'　'+ref:'')+'<br>'+
  '分解參考　'+a('https://www.guitarlu.net/lesson-fingerpicking-basics.html','盧家宏 · T123、T121、T1213121')+'（順撥及往返） · '+
  video('MKy9cg_2O_c','SV 音樂學院 · 彈唱對拍')+'<br>'+
- '合撥參考　'+video('3ArZOBaMeBU','Bromley · 低音與和音')+' · '+
+ '合撥參考　'+video('S7Z_AFLIKxQ','三指合撥示範 · 3:58')+' · '+
  a('https://www.lucianobastosguitar.com/learn/acoustic/fingerpicking-for-beginners','Luciano Bastos · T+3 後接 121')+'（讓高音提早響起）<br>'+
  '掃弦參考　'+a('https://www.guitarlu.net/lesson-sing-12-sing-and-play-find-key.html','盧家宏 · 正拍、Slow Soul 及 Folk Rock')+'。短和弦、合撥延音與句尾留白按本譜改編。<br>'+
- '句尾參考　'+a('https://acousticguitar.com/add-fingerpicking-fills-to-melody-lines/','Acoustic Guitar · 歌句之間的短回應')+' · '+video('ah2JrhaapOA','P–A–M–I 下行')+' · '+a('https://www.free-chords.com/learn/lesson/fingerpicking-arpeggio-patterns/','順撥與折返')+'。本譜按換和弦位置縮短或留白，變化位置每次相同。<br>'+
+ '句尾參考　'+a('https://acousticguitar.com/add-fingerpicking-fills-to-melody-lines/','Acoustic Guitar · 歌句之間的短回應')+' · '+a('https://www.free-chords.com/learn/lesson/fingerpicking-arpeggio-patterns/','順撥與折返')+'。本譜按換和弦位置縮短或留白，變化位置每次相同。<br>'+
  '音色　'+a('https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/master/Discord%20GM/Melodic/026-Acoustic%20Guitar%20%28steel%29.sfz','Jeff Learman · Martin HD28（CC0）')+'，15 個單音採樣，已校音及平衡音量。';
 }
-function render(){sectionScroll=null;transposePlan=choosePlan(song,Math.max(-12,Math.min(12,Math.round(Number(keyShifts[song.id])||0))))||choosePlan(song,0)||choosePlan(song,0,'simple');flatten();barIndex=0;subIndex=0;rowRefs=[];$('title').textContent=song.artist+' · '+song.title;showKeyMeta();$('bpm').value=song.bpm;$('songSelect').innerHTML=songs.map(s=>`<option value="${esc(s.id)}" ${s.id===song.id?'selected':''}>${esc(s.title)}</option>`).join('');$('difficulty').value=difficulty;$('arrangement').value=arrangement;syncGuitar();let index=0;$('score').innerHTML=song.sections.map((sec,si)=>`<section class="section"><div class="section-head"><h2>${esc(sec.name)}</h2><div class="sweep"><strong id="pattern-label-${si}">${esc(currentPattern(sec,si).name)}</strong><span class="steps" id="sweep-${si}">${stepsMarkup(currentPattern(sec,si).steps)}</span><button class="pattern-listen" data-listen="${si}" aria-pressed="false">♪ 試聽</button><span class="pick-note" id="pick-note-${si}" hidden></span></div></div>${sec.rows.map((r,ri)=>{let first=index,k=0,n=r.bars.flat().length;const chordButtons=r.bars.flatMap(bar=>{let idx=index++,start=0;return bar.map((c,ci)=>{let p=posFor(sec,r,ri,k++,n),sub=start*2;start+=c.beats;return `<button class="chord ${harmonyBase(c.name,transposePlan.mode||'simple')!==c.name?'simplified':''}" title="${harmonyBase(c.name,transposePlan.mode||'simple')!==c.name?esc('簡化自 '+transposedChord(c.name,transposePlan.delta)):''}" style="--pos:${p}" data-chord="${esc(displayChord(c.name))}" data-bar="${idx}" data-sub="${sub}" ${isLastBar(flat[idx])?'data-lastbar="1"':''} aria-label="${esc(displayChord(c.name))} 指法，T 用第 ${thumbStringForChord(displayChord(c.name))||'?'} 弦"><span class="t-string">${thumbStringForChord(displayChord(c.name))}</span><span class="chord-row">${ci===0?'<span class="barline">|</span>':''}<span class="chord-text">${esc(displayChord(c.name))}</span>${meterMark(flat[idx],{start:sub/2,beats:c.beats})}</span></button>`})});const anchored=anchoredRow(r,chordButtons,first,si,ri);if(anchored)return endingMarkup(si,ri===sec.rows.length-1)+anchored;const chords=chordButtons.join('');return `${endingMarkup(si,ri===sec.rows.length-1)}<div class="line ${r.lyric?'':'instrumental'} ${addedIds.has(song.id)?'imported-line':''}" id="line-${si}-${ri}" data-first="${first}" data-last="${index-1}"><div class="chords">${chords}</div>${r.lyric?`<div class="lyrics" title="點擊由這行即時播放">${esc(r.lyric.replace(/\^/g,''))}</div>`:''}</div>`}).join('')}</section>`).join('');rowRefs=[...document.querySelectorAll('.line')];buildBars37();$('source').textContent=(song.source||'自訂歌曲')+(song.id==='misunderstanding'?'｜括號按原譜和弦印刷位置補加；':'｜括號為換和弦定位；')+'點擊對應歌詞或前奏等段落的 ▶ 可直接播放。未標拍數及節奏仍為練習估算，非原唱精確同步。採用 Martin HD28 實錄音色。v50：易版維持基本拍型，部分句尾有變化。按「逐小節彈法」可查看或試聽標有變化的部分。各曲獨立練習編配，非原唱指法；可展開逐小節彈法及匯入音檔自行同步。';if(song.id===backSong.id&&!addedIds.has(song.id)){const a=document.createElement('a');a.href='https://www.kanpu8.com/chords/singing-love-songs-with-back/';a.target='_blank';a.rel='noopener noreferrer';a.textContent='查看參考曲譜及歌詞';a.style.cssText='display:block;margin-top:8px;color:#1d6ca1;text-decoration:underline';$('source').appendChild(a);}const ref43=document.createElement('div');ref43.style.marginTop='8px';ref43.innerHTML=reference46();$('source').appendChild(ref43);$('status').textContent='準備播放';$('action').textContent='點擊歌詞或 ▶ 即時播放';document.title=song.title+' · 吉他譜';paint();save();window.scrollTo(0,0)}
+function render(){sectionScroll=null;transposePlan=choosePlan(song,Math.max(-12,Math.min(12,Math.round(Number(keyShifts[song.id])||0))))||choosePlan(song,0)||choosePlan(song,0,'simple');flatten();barIndex=0;subIndex=0;rowRefs=[];$('title').textContent=song.artist+' · '+song.title;showKeyMeta();$('bpm').value=song.bpm;$('songSelect').innerHTML=songs.map(s=>`<option value="${esc(s.id)}" ${s.id===song.id?'selected':''}>${esc(s.title)}</option>`).join('');$('difficulty').value=difficulty;$('arrangement').value=arrangement;syncGuitar();let index=0;$('score').innerHTML=song.sections.map((sec,si)=>`<section class="section"><div class="section-head"><h2>${esc(sec.name)}</h2><div class="sweep"><strong id="pattern-label-${si}">${esc(currentPattern(sec,si).name)}</strong><span class="steps" id="sweep-${si}">${stepsMarkup(currentPattern(sec,si).steps)}</span><button class="pattern-listen" data-listen="${si}" aria-pressed="false">♪ 試聽</button><span class="pick-note" id="pick-note-${si}" hidden></span></div></div>${sec.rows.map((r,ri)=>{let first=index,k=0,n=r.bars.flat().length;const chordButtons=r.bars.flatMap(bar=>{let idx=index++,start=0;return bar.map((c,ci)=>{let p=posFor(sec,r,ri,k++,n),sub=start*2;start+=c.beats;return `<button class="chord ${harmonyBase(c.name,transposePlan.mode||'simple')!==c.name?'simplified':''}" title="${harmonyBase(c.name,transposePlan.mode||'simple')!==c.name?esc('簡化自 '+transposedChord(c.name,transposePlan.delta)):''}" style="--pos:${p}" data-chord="${esc(displayChord(c.name))}" data-bar="${idx}" data-sub="${sub}" ${isLastBar(flat[idx])?'data-lastbar="1"':''} aria-label="${esc(displayChord(c.name))} 指法，T 用第 ${thumbStringForChord(displayChord(c.name))||'?'} 弦"><span class="t-string">${thumbStringForChord(displayChord(c.name))}</span><span class="chord-row">${ci===0?'<span class="barline">|</span>':''}<span class="chord-text">${esc(displayChord(c.name))}</span>${meterMark(flat[idx],{start:sub/2,beats:c.beats})}</span></button>`})});const anchored=anchoredRow(r,chordButtons,first,si,ri);if(anchored)return endingMarkup(si,ri===sec.rows.length-1)+anchored;const chords=chordButtons.join('');return `${endingMarkup(si,ri===sec.rows.length-1)}<div class="line ${r.lyric?'':'instrumental'} ${addedIds.has(song.id)?'imported-line':''}" id="line-${si}-${ri}" data-first="${first}" data-last="${index-1}"><div class="chords">${chords}</div>${r.lyric?`<div class="lyrics" title="點擊由這行即時播放">${esc(r.lyric.replace(/\^/g,''))}</div>`:''}</div>`}).join('')}</section>`).join('');rowRefs=[...document.querySelectorAll('.line')];buildBars37();$('source').textContent=(song.source||'自訂歌曲')+(song.id==='misunderstanding'?'｜括號按原譜和弦印刷位置補加；':'｜括號為換和弦定位；')+'點擊對應歌詞或前奏等段落的 ▶ 可直接播放。未標拍數及節奏仍為練習估算，非原唱精確同步。採用 Martin HD28 實錄音色。v51：易版維持基本拍型，部分句尾有變化。按「逐小節彈法」可查看或試聽標有變化的部分。各曲獨立練習編配，非原唱指法；可展開逐小節彈法及匯入音檔自行同步。';if(song.id===backSong.id&&!addedIds.has(song.id)){const a=document.createElement('a');a.href='https://www.kanpu8.com/chords/singing-love-songs-with-back/';a.target='_blank';a.rel='noopener noreferrer';a.textContent='查看參考曲譜及歌詞';a.style.cssText='display:block;margin-top:8px;color:#1d6ca1;text-decoration:underline';$('source').appendChild(a);}const ref43=document.createElement('div');ref43.style.marginTop='8px';ref43.innerHTML=reference46();$('source').appendChild(ref43);$('status').textContent='準備播放';$('action').textContent='點擊歌詞或 ▶ 即時播放';document.title=song.title+' · 吉他譜';paint();save();window.scrollTo(0,0)}
 function refreshPatterns(){song.sections.forEach((sec,i)=>{let p=currentPattern(sec,i),now=playing&&flat[barIndex]?.si===i,b=now?flat[barIndex]:flat.find(x=>x.si===i);
  const tag=b&&score47(b).mark;
  $('pattern-label-'+i).textContent=(tag?markText47[tag]:p.name)+(now?' · 第 '+b.local+' 小節':' · 首小節');writeSteps($('sweep-'+i),b?rhythm(b).map((v,j)=>j<barSubCount(b)?v:'—'):p.steps);let last=endingBar(i),el=$('ending-'+i);if(el&&last){let e=endingInfo(last),changed=endingChanged(last);el.hidden=!changed;$('ending-label-'+i).textContent=(e?.label||'延音收結')+' · '+last.chords.map(c=>c.name).join(' / ');writeSteps($('ending-steps-'+i),rhythm(last));el.classList.toggle('ending-now',playing&&flat[barIndex]===last&&changed);document.querySelectorAll(`.chord[data-bar="${flat.indexOf(last)}"]`).forEach(ch=>ch.classList.toggle('ending-chord',changed));}});}
@@ -548,54 +536,17 @@ function figure47(key,n,length,start){
  const full=group46(n,true), upper=group46(n), a=map[3]!==undefined;
  const rest='·', seq=Array(length).fill(rest);
  if(length===2||key==='hold'){seq[0]=full;return seq}
- // A is the ring finger if present. On a compact three-string grip, use M.
- const top=a?'3':'2', inner=a?'1+2':'1';
  const d=shape(n),need3=a&&qualityTones(n).includes(notePC(d,map[3]))&&
-   !['T','1','2'].some(f=>notePC(d,map[f])===notePC(d,map[3]));
- const upperPair=need3?'2+3':'2';
- const insert=(offset,notes)=>notes.forEach((f,i)=>{if(i+offset<length)seq[i+offset]=f;});
- const repeat=(notes)=>{insert(0,notes);if(length===8)insert(4,notes)};
- const ascent=a?['T','1','2','3']:['T','1','2',rest];
- const descent=a?['T','3','2','1']:['T','2','1',rest];
- const pinch=a?['T+3','1','2','1']:['T','1','2','1'];
- switch(key){
- case 'sway':repeat(['T',rest,upper]);break;
- case 'space':insert(0,['T',rest,upper]);break;
- case 'high':repeat(['T+'+top,rest,inner]);break;
- case 'air':
-   if(length===4)insert(0,['T',rest,'1',upperPair]);
-   else insert(0,['T',rest,'1',rest,length===6?upperPair:'2',rest,a?'3':rest]);
-   break;
- case 'softDown':
-   if(length===4)insert(0,['T',rest,upperPair,'1']);
-   else if(length===6)insert(0,['T',rest,upperPair,rest,'1']);
-   else insert(0,['T',rest,top,rest,a?'2':'1',rest,a?'1':rest]);
-   break;
- case 'late':repeat(['T',rest,'1',upperPair]);break;
- case 'early':repeat(['T','1',upperPair,rest]);break;
- case 'rise':repeat(ascent);break;
- case 'down':repeat(descent);break;
- case 'arch':
-   insert(0,start===4?descent:ascent);
-   if(length===8)insert(4,descent);
-   break;
- case 'curve':
-   insert(0,ascent);
-   if(length>4)insert(4,a?['2','1']:['1',rest]);
-   break;
- case 'ring':repeat(pinch);break;
- case 'gentle':repeat([a?'T+3':'T','1','2',rest]);break;
- case 'echo':
-   if(length===4)insert(0,['T',rest,upperPair,'1']);
-   else insert(0,a?['T',rest,'3','2','1',rest,'2','1']:['T',rest,'2','1','T',rest,'2','1']);
-   break;
- case 'fall':
-   if(length===8&&a)insert(0,['T','1','2','1','3','1','2','1']);
-   else if(length===6&&a)insert(0,['T','1','2','1','3',rest]);
-   else repeat([need3?'T+3':'T','1','2','1']);
-   break;
- default:repeat([need3?'T+3':'T','1','2','1']);
- }
+  !['T','1','2'].some(f=>notePC(d,map[f])===notePC(d,map[3]));
+ const easy=difficulty==='easy';
+ const repeat=cell=>{seq.splice(0,4,...cell);if(length===8)seq.splice(4,4,...cell)};
+ // The third beat is left ringing before a one-beat passing bass.
+ if(key==='sway')repeat(['T',rest,upper,rest]);
+ else if(key==='rise'){
+  if(easy&&length===8)return ['T',rest,'1',rest,'2',rest,a?'3':rest,rest];
+  repeat(easy?['T','1',need3?'2+3':'2',rest]:['T','1','2',a?'3':rest]);
+ }else if(key==='fall'&&length===8&&a)return ['T','1','2','1','3','1','2','1'];
+ else repeat([a&&(key==='ring'||need3)?'T+3':'T','1','2','1']);
  return seq;
 }
 function swept47(b,c,key){
@@ -631,8 +582,9 @@ function score47(b){
    alt=(mark==='r'||mark==='l')?soft:one;
    if(!final&&!differs(alt))alt=differs(one)?one:soft;
   }else{
-   const turns=easy?{b:['hold','space'],h:['hold','space'],r:['softDown','air'],l:['early','high']}:
-     {b:['space','hold'],h:['hold','space'],r:[len>=6?'curve':'down','rise'],l:['ring','arch']};
+   // Reuse learned gestures at the marked phrase ends, with no new run.
+   const response=key==='sway'?'rise':'sway';
+   const turns={b:['hold'],h:['hold'],r:[response],l:[easy?response:key==='ring'?'rise':'ring',response]};
    const choices=turns[mark].map(k=>figure47(k,target.name,len,0));
    alt=final?choices[0]:choices.find(differs);
   }
