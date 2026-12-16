@@ -1,0 +1,41 @@
+name: Update GU x UNIQLO men catalog
+
+on:
+  schedule:
+    # 01:50 UTC = 09:50 Asia/Hong_Kong, every day
+    - cron: "50 1 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-gu-uniqlo-men
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch latest men's products from GU HK and UNIQLO HK
+        run: python3 scripts/update_gu_uniqlo_men.py
+
+      - name: Commit updated catalog if it changed
+        run: |
+          if git diff --quiet -- gu-uniqlo-men/data/products.json; then
+            echo "products.json unchanged; nothing to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add gu-uniqlo-men/data/products.json
+          git commit -m "Update GU x UNIQLO men's catalog ($(TZ=Asia/Hong_Kong date +%F))"
+          git push
