@@ -1,0 +1,3686 @@
+{
+ "updatedAt": "2026-12-17T07:24:05+08:00",
+ "counts": {
+  "GU": 140,
+  "UNIQLO": 140
+ },
+ "sources": [
+  {
+   "brand": "GU",
+   "api": "https://d.gu-global.com/hk/p/search/products/by-category",
+   "catalog": "https://www.gu-global.com/hk/zh_HK/men.html",
+   "categories": [
+    "men-outer",
+    "men-tshirtsweat",
+    "men-shirtpolo",
+    "men-sweat",
+    "men-knitcardigan",
+    "men-bottoms",
+    "men-shoes-all",
+    "men-bagsaccessories",
+    "men-underwearsocks",
+    "men-loungeset-all"
+   ]
+  },
+  {
+   "brand": "UNIQLO",
+   "api": "https://d.uniqlo.com.hk/p/search/products/by-category",
+   "catalog": "https://www.uniqlo.com.hk/zh_HK/men.html",
+   "categories": [
+    "all-men-outerwear",
+    "all-men-tops-tshirts",
+    "all-men-shirts-polo",
+    "all-men-tops-sweat",
+    "all-men-tops-fleece",
+    "all-men-tops-knitwear",
+    "all-men-bottoms",
+    "all-men-accessories-shoes",
+    "all-men-accessories",
+    "all-men-innerwear",
+    "all-men-loungewear"
+   ]
+  }
+ ],
+ "products": [
+  {
+   "brand": "GU",
+   "name": "COZY MELTON Parka/ENGINEERED GARMENTS",
+   "price": 299,
+   "originalPrice": 499,
+   "category": "外套",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000006981/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000006981",
+   "sizes": [
+    "XS–XXL"
+   ],
+   "code": "360552"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "PUFFTECH 背心",
+   "price": 299,
+   "originalPrice": 399,
+   "category": "外套",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000056623/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000056623",
+   "sizes": [
+    "XS–4XL"
+   ],
+   "code": "487348"
+  },
+  {
+   "brand": "GU",
+   "name": "Heavy Weight Sweat Cocoon Hoodie/ST (Oversized Fit)",
+   "price": 149,
+   "originalPrice": 199,
+   "category": "上衣",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000006766/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000006766",
+   "sizes": [
+    "XS–3XL"
+   ],
+   "code": "360458"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "柔軟磨毛圓領 T 恤 [長袖] 479783 / 469940 /",
+   "price": 99,
+   "originalPrice": null,
+   "category": "上衣",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000056773/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000056773",
+   "sizes": [
+    "XS–4XL"
+   ],
+   "code": "486106"
+  },
+  {
+   "brand": "GU",
+   "name": "Utility Shirt Jacket/UL",
+   "price": 99,
+   "originalPrice": 199,
+   "category": "上衣",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000006694/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000006694",
+   "sizes": [
+    "XS–XL"
+   ],
+   "code": "360719"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "法蘭絨恤衫 [長袖]",
+   "price": 199,
+   "originalPrice": null,
+   "category": "上衣",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000056577/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000056577",
+   "sizes": [
+    "XS–3XL"
+   ],
+   "code": "486600"
+  },
+  {
+   "brand": "GU",
+   "name": "Heavy Weight Sweatshirt/Bicolor/ST",
+   "price": 199,
+   "originalPrice": null,
+   "category": "上衣",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000007208/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000007208",
+   "sizes": [
+    "XS–XXL"
+   ],
+   "code": "362873"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "寬鬆衛衣 481040 / 482310 / 486125 /",
+   "price": 199,
+   "originalPrice": null,
+   "category": "上衣",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000057459/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000057459",
+   "sizes": [
+    "XS–4XL"
+   ],
+   "code": "489935"
+  },
+  {
+   "brand": "GU",
+   "name": "Puffy Touch Knit Henley Neck Sweater/UL",
+   "price": 199,
+   "originalPrice": null,
+   "category": "針織",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000006921/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000006921",
+   "sizes": [
+    "XS–XXL"
+   ],
+   "code": "361739"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "搖粒絨半開領鈕扣衛衣",
+   "price": 149,
+   "originalPrice": 199,
+   "category": "上衣",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000056956/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000056956",
+   "sizes": [
+    "XS–4XL"
+   ],
+   "code": "487929"
+  },
+  {
+   "brand": "GU",
+   "name": "3D Barrel Jeans/UL",
+   "price": 199,
+   "originalPrice": null,
+   "category": "褲裝",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000007226/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000007226",
+   "sizes": [
+    "XS–3XL"
+   ],
+   "code": "362052"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "Merino 圓領針織衫 478535 / 469395 /",
+   "price": 199,
+   "originalPrice": 249,
+   "category": "針織",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000056976/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000056976",
+   "sizes": [
+    "XS–3XL"
+   ],
+   "code": "486058"
+  },
+  {
+   "brand": "GU",
+   "name": "Volume Sole Work Shoes/UL",
+   "price": 149,
+   "originalPrice": 249,
+   "category": "鞋款",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000006469/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000006469",
+   "sizes": [
+    "25.0cm–29.0cm"
+   ],
+   "code": "360793"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "繭形褲 (褲內襠長 70-76cm) 484875 /",
+   "price": 199,
+   "originalPrice": 249,
+   "category": "褲裝",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000056293/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000056293",
+   "sizes": [
+    "XS–3XL"
+   ],
+   "code": "490634"
+  },
+  {
+   "brand": "GU",
+   "name": "Soft Nylon Cocoon Bag/UL",
+   "price": 149,
+   "originalPrice": null,
+   "category": "配飾",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000006274/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000006274",
+   "sizes": [
+    "ONE SIZE"
+   ],
+   "code": "361087"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "綁帶鞋",
+   "price": 199,
+   "originalPrice": 299,
+   "category": "鞋款",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000057012/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000057012",
+   "sizes": [
+    "24.0cm–27.0cm"
+   ],
+   "code": "486769"
+  },
+  {
+   "brand": "GU",
+   "name": "Style-Dry Boxer Briefs",
+   "price": 39,
+   "originalPrice": null,
+   "category": "內衣．襪子",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000005682/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000005682",
+   "sizes": [
+    "S–XXL"
+   ],
+   "code": "358923"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "棉質肩背包",
+   "price": 149,
+   "originalPrice": null,
+   "category": "配飾",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000056804/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000056804",
+   "sizes": [
+    "One Size"
+   ],
+   "code": "488141"
+  },
+  {
+   "brand": "GU",
+   "name": "Marshmallow Feel Lounge Set/L/CHIIKAWA",
+   "price": 249,
+   "originalPrice": null,
+   "category": "居家服",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000006894/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000006894",
+   "sizes": [
+    "M–XXL"
+   ],
+   "code": "361126"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "平腳短褲 479485 / 482587 / 486865 / 490803 /",
+   "price": 49,
+   "originalPrice": null,
+   "category": "內衣．襪子",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000052132/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000052132",
+   "sizes": [
+    "S–3XL"
+   ],
+   "code": "474215"
+  },
+  {
+   "brand": "GU",
+   "name": "COZY MELTON Zip Jacket/MN",
+   "price": 399,
+   "originalPrice": null,
+   "category": "外套",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000007017/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000007017",
+   "sizes": [
+    "XS–3XL"
+   ],
+   "code": "360564"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "彈性輕便短褲 (褲內襠長 19-22.5cm) 476081 / 464822 /",
+   "price": 149,
+   "originalPrice": null,
+   "category": "居家服",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000055269/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000055269",
+   "sizes": [
+    "XS–3XL"
+   ],
+   "code": "481582"
+  },
+  {
+   "brand": "GU",
+   "name": "Heavy weight sweat cocoon hoodie/bicolor/ST (Oversized Fit)",
+   "price": 199,
+   "originalPrice": 249,
+   "category": "上衣",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000006722/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000006722",
+   "sizes": [
+    "XS–XXL"
+   ],
+   "code": "361576"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "PUFFTECH 薄背心",
+   "price": 249,
+   "originalPrice": 299,
+   "category": "外套",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000056771/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000056771",
+   "sizes": [
+    "XS–4XL"
+   ],
+   "code": "487440"
+  },
+  {
+   "brand": "GU",
+   "name": "Dry Utility Shirt/UL",
+   "price": 149,
+   "originalPrice": 199,
+   "category": "上衣",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000006801/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000006801",
+   "sizes": [
+    "XS–XXL"
+   ],
+   "code": "362644"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "柔軟磨毛樽領 T 恤 [長袖]",
+   "price": 79,
+   "originalPrice": 99,
+   "category": "上衣",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000056774/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000056774",
+   "sizes": [
+    "XS–4XL"
+   ],
+   "code": "486129"
+  },
+  {
+   "brand": "GU",
+   "name": "Heavy Weight Sweat Cocoon Hoodie/Bicolor2/ST",
+   "price": 249,
+   "originalPrice": null,
+   "category": "上衣",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000007206/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000007206",
+   "sizes": [
+    "XS–XXL"
+   ],
+   "code": "362874"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "法蘭絨恤衫 [長袖]",
+   "price": 199,
+   "originalPrice": null,
+   "category": "上衣",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000056581/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000056581",
+   "sizes": [
+    "XS–3XL"
+   ],
+   "code": "486593"
+  },
+  {
+   "brand": "GU",
+   "name": "Puffy Touch Knit Crew Neck Sweater/CL",
+   "price": 199,
+   "originalPrice": null,
+   "category": "針織",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000006563/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000006563",
+   "sizes": [
+    "XS–3XL"
+   ],
+   "code": "360414"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "衛衣 486117 /",
+   "price": 149,
+   "originalPrice": 199,
+   "category": "上衣",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000057382/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000057382",
+   "sizes": [
+    "XS–4XL"
+   ],
+   "code": "489928"
+  },
+  {
+   "brand": "GU",
+   "name": "3D Barrel Work Pants/UL",
+   "price": 199,
+   "originalPrice": null,
+   "category": "褲裝",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000007214/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000007214",
+   "sizes": [
+    "XS–XXL"
+   ],
+   "code": "362251"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "搖粒絨束腳褲 (褲內襠長 68-74cm)",
+   "price": 99,
+   "originalPrice": 199,
+   "category": "上衣",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000056948/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000056948",
+   "sizes": [
+    "XS–4XL"
+   ],
+   "code": "491268"
+  },
+  {
+   "brand": "GU",
+   "name": "Coin Loafers/CL",
+   "price": 149,
+   "originalPrice": 199,
+   "category": "鞋款",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000007149/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000007149",
+   "sizes": [
+    "25.0cm–29.0cm"
+   ],
+   "code": "363536"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "Merino V 領針織衫",
+   "price": 199,
+   "originalPrice": 249,
+   "category": "針織",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000056563/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000056563",
+   "sizes": [
+    "S–XL"
+   ],
+   "code": "486063"
+  },
+  {
+   "brand": "GU",
+   "name": "Nylon Mini Boston Bag/MN",
+   "price": 99,
+   "originalPrice": 149,
+   "category": "配飾",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000006275/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000006275",
+   "sizes": [
+    "ONE SIZE"
+   ],
+   "code": "361180"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "繭形牛仔褲 (較長款式) (褲內襠長 84cm)",
+   "price": 299,
+   "originalPrice": null,
+   "category": "褲裝",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000056242/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000056242",
+   "sizes": [
+    "28inch–38inch"
+   ],
+   "code": "489557"
+  },
+  {
+   "brand": "GU",
+   "name": "Woven Boxers/CL",
+   "price": 39,
+   "originalPrice": null,
+   "category": "內衣．襪子",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000006324/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000006324",
+   "sizes": [
+    "S–XXL"
+   ],
+   "code": "360759"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "拼接休閒鞋",
+   "price": 199,
+   "originalPrice": 299,
+   "category": "鞋款",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000057000/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000057000",
+   "sizes": [
+    "23.0cm–27.5cm"
+   ],
+   "code": "486211"
+  },
+  {
+   "brand": "GU",
+   "name": "Sweat Lounge Set/L/Pokemon",
+   "price": 199,
+   "originalPrice": 249,
+   "category": "居家服",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000006787/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000006787",
+   "sizes": [
+    "XS–XL"
+   ],
+   "code": "361125"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "工裝肩背包 488859 /",
+   "price": 149,
+   "originalPrice": null,
+   "category": "配飾",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000057441/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000057441",
+   "sizes": [
+    "One Size"
+   ],
+   "code": "489601"
+  },
+  {
+   "brand": "GU",
+   "name": "COZY MELTON Balmacaan Coat/CL",
+   "price": 499,
+   "originalPrice": null,
+   "category": "外套",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000007018/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000007018",
+   "sizes": [
+    "XS–3XL"
+   ],
+   "code": "360538"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "平腳短褲",
+   "price": 49,
+   "originalPrice": null,
+   "category": "內衣．襪子",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000056243/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000056243",
+   "sizes": [
+    "S–XXL"
+   ],
+   "code": "486871"
+  },
+  {
+   "brand": "GU",
+   "name": "Sweatshirt/JOJO Bizarre Adventure",
+   "price": 249,
+   "originalPrice": null,
+   "category": "上衣",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000007029/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000007029",
+   "sizes": [
+    "XS–XXL"
+   ],
+   "code": "360444"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "麻質混紡輕便短褲 (褲內襠長 16.5-20cm)",
+   "price": 149,
+   "originalPrice": null,
+   "category": "居家服",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000055553/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000055553",
+   "sizes": [
+    "XS–3XL"
+   ],
+   "code": "482260"
+  },
+  {
+   "brand": "GU",
+   "name": "Flannel Shirt/Checked1/PF",
+   "price": 99,
+   "originalPrice": 149,
+   "category": "上衣",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000006580/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000006580",
+   "sizes": [
+    "XS–3XL"
+   ],
+   "code": "360389"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "PUFFTECH 外套",
+   "price": 299,
+   "originalPrice": 449,
+   "category": "外套",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000056615/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000056615",
+   "sizes": [
+    "XS–4XL"
+   ],
+   "code": "486171"
+  },
+  {
+   "brand": "GU",
+   "name": "Sweat Relaxed Knee Length Shorts",
+   "price": 39,
+   "originalPrice": 79,
+   "category": "上衣",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000005834/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000005834",
+   "sizes": [
+    "XS–XL"
+   ],
+   "code": "358971"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "華夫格亨利領 T 恤 [長袖] 479784 / 482766 / 486104 /",
+   "price": 129,
+   "originalPrice": null,
+   "category": "上衣",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000057230/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000057230",
+   "sizes": [
+    "XS–4XL"
+   ],
+   "code": "489926"
+  },
+  {
+   "brand": "GU",
+   "name": "Puffy Touch Knit Crew Neck Sweater/CL",
+   "price": 99,
+   "originalPrice": 199,
+   "category": "針織",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000007326/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000007326",
+   "sizes": [
+    "XS–3XL"
+   ],
+   "code": "360414"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "法蘭絨恤衫 [長袖]",
+   "price": 149,
+   "originalPrice": 249,
+   "category": "上衣",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000056667/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000056667",
+   "sizes": [
+    "XS–3XL"
+   ],
+   "code": "488794"
+  },
+  {
+   "brand": "GU",
+   "name": "3D Barrel Jeans/PF",
+   "price": 199,
+   "originalPrice": null,
+   "category": "褲裝",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000006430/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000006430",
+   "sizes": [
+    "XS–3XL"
+   ],
+   "code": "361123"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "衛衣",
+   "price": 99,
+   "originalPrice": 199,
+   "category": "上衣",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000057554/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000057554",
+   "sizes": [
+    "XS–4XL"
+   ],
+   "code": "486117"
+  },
+  {
+   "brand": "GU",
+   "name": "High Top Sneakers/UL",
+   "price": 79,
+   "originalPrice": 249,
+   "category": "鞋款",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000006822/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000006822",
+   "sizes": [
+    "24.0cm–26.0cm"
+   ],
+   "code": "360787"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "Merino 混紡圓領針織衫",
+   "price": 149,
+   "originalPrice": 249,
+   "category": "針織",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000057002/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000057002",
+   "sizes": [
+    "XS–XL"
+   ],
+   "code": "487487"
+  },
+  {
+   "brand": "GU",
+   "name": "2WAY Tote Bag/ENGINEERED GARMENTS",
+   "price": 99,
+   "originalPrice": 199,
+   "category": "配飾",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000006969/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000006969",
+   "sizes": [
+    "ONE SIZE"
+   ],
+   "code": "361185"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "繭形牛仔褲 (INDIGO) (較長款式) (褲內襠長 84cm)",
+   "price": 299,
+   "originalPrice": null,
+   "category": "褲裝",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000056248/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000056248",
+   "sizes": [
+    "29inch–38inch"
+   ],
+   "code": "489566"
+  },
+  {
+   "brand": "GU",
+   "name": "Woven Boxers/Dog/CL",
+   "price": 39,
+   "originalPrice": null,
+   "category": "內衣．襪子",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000006330/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000006330",
+   "sizes": [
+    "S–XL"
+   ],
+   "code": "361566"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "拼接休閒鞋 484330 /",
+   "price": 199,
+   "originalPrice": 299,
+   "category": "鞋款",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000056277/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000056277",
+   "sizes": [
+    "27.0cm"
+   ],
+   "code": "486211"
+  },
+  {
+   "brand": "GU",
+   "name": "Cotton Color Lounge Set/S",
+   "price": 99,
+   "originalPrice": null,
+   "category": "居家服",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000005712/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000005712",
+   "sizes": [
+    "XS–XXL"
+   ],
+   "code": "358967"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "柔軟肩背包",
+   "price": 149,
+   "originalPrice": null,
+   "category": "配飾",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000057155/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000057155",
+   "sizes": [
+    "One Size"
+   ],
+   "code": "489571"
+  },
+  {
+   "brand": "GU",
+   "name": "Heavy weight sweat cocoon full-zip hoodie/ST (Oversized Fit)",
+   "price": 149,
+   "originalPrice": 249,
+   "category": "外套",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000006767/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000006767",
+   "sizes": [
+    "XS–3XL"
+   ],
+   "code": "360454"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "平腳短褲",
+   "price": 29,
+   "originalPrice": 49,
+   "category": "內衣．襪子",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000056240/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000056240",
+   "sizes": [
+    "S–M"
+   ],
+   "code": "486868"
+  },
+  {
+   "brand": "GU",
+   "name": "Sweatshirt/JOJO Bizarre Adventure",
+   "price": 249,
+   "originalPrice": null,
+   "category": "上衣",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000007028/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000007028",
+   "sizes": [
+    "XS–XXL"
+   ],
+   "code": "360444"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "彈性輕便短褲 (褲內襠長 19-22.5cm)",
+   "price": 149,
+   "originalPrice": null,
+   "category": "居家服",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000055471/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000055471",
+   "sizes": [
+    "XS–3XL"
+   ],
+   "code": "481583"
+  },
+  {
+   "brand": "GU",
+   "name": "Denim Oversized Shirt/PF",
+   "price": 79,
+   "originalPrice": 149,
+   "category": "上衣",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000006401/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000006401",
+   "sizes": [
+    "L–XXL"
+   ],
+   "code": "361713"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "PUFFTECH 連帽外套",
+   "price": 499,
+   "originalPrice": null,
+   "category": "外套",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000056618/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000056618",
+   "sizes": [
+    "XS–4XL"
+   ],
+   "code": "486172"
+  },
+  {
+   "brand": "GU",
+   "name": "Sweat Relaxed Knee Length Shorts/Lined",
+   "price": 39,
+   "originalPrice": 79,
+   "category": "上衣",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000006103/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000006103",
+   "sizes": [
+    "XS–S"
+   ],
+   "code": "360286"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "U AIRism 棉質寬鬆圓領 T 恤 465185 / 484363 / 475355 / 482295 / 493232 /",
+   "price": 149,
+   "originalPrice": null,
+   "category": "上衣",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000057232/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000057232",
+   "sizes": [
+    "XS–4XL"
+   ],
+   "code": "489927"
+  },
+  {
+   "brand": "GU",
+   "name": "Rib Stitched Knitted Full-Zip Hoodie/MN",
+   "price": 249,
+   "originalPrice": null,
+   "category": "針織",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000006944/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000006944",
+   "sizes": [
+    "XS–3XL"
+   ],
+   "code": "361758"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "法蘭絨恤衫 [長袖]",
+   "price": 149,
+   "originalPrice": 249,
+   "category": "上衣",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000056788/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000056788",
+   "sizes": [
+    "XS–3XL"
+   ],
+   "code": "486615"
+  },
+  {
+   "brand": "GU",
+   "name": "3D Barrel Jeans/PF 較長版",
+   "price": 199,
+   "originalPrice": null,
+   "category": "褲裝",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000006429/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000006429",
+   "sizes": [
+    "XS–XL"
+   ],
+   "code": "361124"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "寬鬆衛衣",
+   "price": 199,
+   "originalPrice": null,
+   "category": "上衣",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000057267/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000057267",
+   "sizes": [
+    "XS–4XL"
+   ],
+   "code": "492225"
+  },
+  {
+   "brand": "GU",
+   "name": "Faux Leather Sneakers/MN",
+   "price": 149,
+   "originalPrice": null,
+   "category": "鞋款",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000006388/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000006388",
+   "sizes": [
+    "23.0cm–29.0cm"
+   ],
+   "code": "361571"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "茄士咩圓領針織衫 469404 / 478543 /",
+   "price": 599,
+   "originalPrice": 699,
+   "category": "針織",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000056603/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000056603",
+   "sizes": [
+    "XS–3XL"
+   ],
+   "code": "486074"
+  },
+  {
+   "brand": "GU",
+   "name": "Corduroy Cocoon Bag/CL",
+   "price": 149,
+   "originalPrice": 199,
+   "category": "配飾",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000006820/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000006820",
+   "sizes": [
+    "ONE SIZE"
+   ],
+   "code": "361841"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "EZY 繭形牛仔褲 (褲內襠長 72-78cm) 488630 /",
+   "price": 199,
+   "originalPrice": 299,
+   "category": "褲裝",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000056522/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000056522",
+   "sizes": [
+    "XS–XL"
+   ],
+   "code": "492035"
+  },
+  {
+   "brand": "GU",
+   "name": "Woven Boxers/Cat/CL",
+   "price": 39,
+   "originalPrice": null,
+   "category": "內衣．襪子",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000006328/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000006328",
+   "sizes": [
+    "S–XL"
+   ],
+   "code": "361594"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "工裝背包",
+   "price": 299,
+   "originalPrice": null,
+   "category": "配飾",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000057125/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000057125",
+   "sizes": [
+    "One Size"
+   ],
+   "code": "489600"
+  },
+  {
+   "brand": "GU",
+   "name": "Flannel Pajamas/L/CZ (Relaxed Fit)",
+   "price": 199,
+   "originalPrice": 249,
+   "category": "居家服",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000006578/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000006578",
+   "sizes": [
+    "S–XL"
+   ],
+   "code": "361337"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "平腳短褲 490811 /",
+   "price": 49,
+   "originalPrice": null,
+   "category": "內衣．襪子",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000056225/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000056225",
+   "sizes": [
+    "S–3XL"
+   ],
+   "code": "489021"
+  },
+  {
+   "brand": "GU",
+   "name": "Windproof Shell Parka/ST (Oversized Fit)",
+   "price": 249,
+   "originalPrice": null,
+   "category": "外套",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000007195/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000007195",
+   "sizes": [
+    "XS–3XL"
+   ],
+   "code": "362097"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "彈性輕便短褲 (褲內襠長 19-22.5cm) 476081 / 464822 /",
+   "price": 59,
+   "originalPrice": 149,
+   "category": "居家服",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000056868/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000056868",
+   "sizes": [
+    "3XL"
+   ],
+   "code": "481582"
+  },
+  {
+   "brand": "GU",
+   "name": "Heavy Weight Sweat Half-zip Pullover/ST",
+   "price": 149,
+   "originalPrice": 199,
+   "category": "上衣",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000006627/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000006627",
+   "sizes": [
+    "XS–3XL"
+   ],
+   "code": "360442"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "收納袋",
+   "price": 29,
+   "originalPrice": null,
+   "category": "外套",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000056610/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000056610",
+   "sizes": [
+    "M–L"
+   ],
+   "code": "492313"
+  },
+  {
+   "brand": "GU",
+   "name": "Flannel Shirt/Checked3/PF",
+   "price": 99,
+   "originalPrice": 149,
+   "category": "上衣",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000006641/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000006641",
+   "sizes": [
+    "XS–3XL"
+   ],
+   "code": "360391"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "U 圓領 T 恤 485563 / 465186 / 475356 / 482296 /",
+   "price": 99,
+   "originalPrice": null,
+   "category": "上衣",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000057046/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000057046",
+   "sizes": [
+    "XS–4XL"
+   ],
+   "code": "489929"
+  },
+  {
+   "brand": "GU",
+   "name": "Heavy Weight Sweat Jogger Pants/ST",
+   "price": 129,
+   "originalPrice": 199,
+   "category": "上衣",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000006774/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000006774",
+   "sizes": [
+    "XS–3XL"
+   ],
+   "code": "360522"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "法蘭絨恤衫 [長袖]",
+   "price": 199,
+   "originalPrice": null,
+   "category": "上衣",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000056786/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000056786",
+   "sizes": [
+    "XS–3XL"
+   ],
+   "code": "486601"
+  },
+  {
+   "brand": "GU",
+   "name": "Rib Stitched Polo Sweater/MN",
+   "price": 199,
+   "originalPrice": null,
+   "category": "針織",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000006945/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000006945",
+   "sizes": [
+    "XS–XXL"
+   ],
+   "code": "361756"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "KAWS UNIVERSE 衛衣",
+   "price": 149,
+   "originalPrice": 199,
+   "category": "上衣",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000056992/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000056992",
+   "sizes": [
+    "XS–4XL"
+   ],
+   "code": "493506"
+  },
+  {
+   "brand": "GU",
+   "name": "3D Barrel Jeans/UL 較長版",
+   "price": 199,
+   "originalPrice": null,
+   "category": "褲裝",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000007227/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000007227",
+   "sizes": [
+    "XS–3XL"
+   ],
+   "code": "362053"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "茄士咩圓領針織衫",
+   "price": 599,
+   "originalPrice": 699,
+   "category": "針織",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000057553/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000057553",
+   "sizes": [
+    "XS–3XL"
+   ],
+   "code": "486074"
+  },
+  {
+   "brand": "GU",
+   "name": "Oblique Toe Boots/UL",
+   "price": 149,
+   "originalPrice": 399,
+   "category": "鞋款",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000006821/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000006821",
+   "sizes": [
+    "25.0cm–28.0cm"
+   ],
+   "code": "361451"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "繭形牛仔褲 (褲內襠長 74-77cm) 488743 /",
+   "price": 299,
+   "originalPrice": null,
+   "category": "褲裝",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000057680/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000057680",
+   "sizes": [
+    "27inch–38inch"
+   ],
+   "code": "496006"
+  },
+  {
+   "brand": "GU",
+   "name": "Fluffy Cocoon Bag/PF",
+   "price": 79,
+   "originalPrice": 199,
+   "category": "配飾",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000006819/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000006819",
+   "sizes": [
+    "ONE SIZE"
+   ],
+   "code": "361740"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "工裝背包",
+   "price": 299,
+   "originalPrice": null,
+   "category": "配飾",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000056047/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000056047",
+   "sizes": [
+    "One Size"
+   ],
+   "code": "488858"
+  },
+  {
+   "brand": "GU",
+   "name": "Boxer Briefs/ST",
+   "price": 39,
+   "originalPrice": null,
+   "category": "內衣．襪子",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000006337/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000006337",
+   "sizes": [
+    "S–XXL"
+   ],
+   "code": "360741"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "平腳短褲 483997 / 486872 / 490806 /",
+   "price": 49,
+   "originalPrice": null,
+   "category": "內衣．襪子",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000053665/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000053665",
+   "sizes": [
+    "S–3XL"
+   ],
+   "code": "479487"
+  },
+  {
+   "brand": "GU",
+   "name": "Flannel Gown/CZ",
+   "price": 79,
+   "originalPrice": 249,
+   "category": "居家服",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000006744/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000006744",
+   "sizes": [
+    "FREE SIZE"
+   ],
+   "code": "360711"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "麻質混紡輕便短褲 (褲內襠長 16.5-20cm)",
+   "price": 59,
+   "originalPrice": 149,
+   "category": "居家服",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000057030/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000057030",
+   "sizes": [
+    "XS"
+   ],
+   "code": "482260"
+  },
+  {
+   "brand": "GU",
+   "name": "Smooth Sweat Hoodie/MN",
+   "price": 149,
+   "originalPrice": 199,
+   "category": "外套",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000006585/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000006585",
+   "sizes": [
+    "S–XL"
+   ],
+   "code": "361365"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "無縫羽絨連帽外套",
+   "price": 799,
+   "originalPrice": null,
+   "category": "外套",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000056854/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000056854",
+   "sizes": [
+    "XS–3XL"
+   ],
+   "code": "486176"
+  },
+  {
+   "brand": "GU",
+   "name": "Half-Zip Fleece Pullover/Pokemon",
+   "price": 149,
+   "originalPrice": 199,
+   "category": "上衣",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000006780/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000006780",
+   "sizes": [
+    "XXL"
+   ],
+   "code": "361730"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "寬版短身 T 恤",
+   "price": 99,
+   "originalPrice": null,
+   "category": "上衣",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000055915/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000055915",
+   "sizes": [
+    "XS–4XL"
+   ],
+   "code": "487962"
+  },
+  {
+   "brand": "GU",
+   "name": "Twill Oversized Shirt/Checked/CL",
+   "price": 59,
+   "originalPrice": 149,
+   "category": "上衣",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000006696/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000006696",
+   "sizes": [
+    "M–L"
+   ],
+   "code": "360718"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "法蘭絨恤衫 [長袖]",
+   "price": 199,
+   "originalPrice": null,
+   "category": "上衣",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000056580/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000056580",
+   "sizes": [
+    "XS–3XL"
+   ],
+   "code": "486601"
+  },
+  {
+   "brand": "GU",
+   "name": "Heavy Weight Sweat Jogger Pants/ST 較長版",
+   "price": 129,
+   "originalPrice": 199,
+   "category": "上衣",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000006768/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000006768",
+   "sizes": [
+    "XS–3XL"
+   ],
+   "code": "361130"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "KAWS UNIVERSE 衛衣",
+   "price": 149,
+   "originalPrice": 199,
+   "category": "上衣",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000056986/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000056986",
+   "sizes": [
+    "XS–4XL"
+   ],
+   "code": "486296"
+  },
+  {
+   "brand": "GU",
+   "name": "Wide Ribbed V Neck Sweater/CL",
+   "price": 99,
+   "originalPrice": 199,
+   "category": "針織",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000006943/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000006943",
+   "sizes": [
+    "XS–XXL"
+   ],
+   "code": "361307"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "茄士咩樽領針織衫",
+   "price": 599,
+   "originalPrice": 699,
+   "category": "針織",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000056708/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000056708",
+   "sizes": [
+    "S–XL"
+   ],
+   "code": "486076"
+  },
+  {
+   "brand": "GU",
+   "name": "Light Denim Barrel Relaxed Pants",
+   "price": 39,
+   "originalPrice": 199,
+   "category": "褲裝",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000005794/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000005794",
+   "sizes": [
+    "XXL"
+   ],
+   "code": "359235"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "繭形牛仔褲 (INDIGO) (褲內襠長 74-77cm)",
+   "price": 299,
+   "originalPrice": null,
+   "category": "褲裝",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000056330/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000056330",
+   "sizes": [
+    "27inch–38inch"
+   ],
+   "code": "489565"
+  },
+  {
+   "brand": "GU",
+   "name": "Color Canvas Sneakers/PF",
+   "price": 149,
+   "originalPrice": null,
+   "category": "鞋款",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000006367/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000006367",
+   "sizes": [
+    "23.0cm–28.0cm"
+   ],
+   "code": "361086"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "肩背包",
+   "price": 149,
+   "originalPrice": 199,
+   "category": "配飾",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000057112/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000057112",
+   "sizes": [
+    "One Size"
+   ],
+   "code": "488439"
+  },
+  {
+   "brand": "GU",
+   "name": "Cord Shoulder Pouch/ST",
+   "price": 79,
+   "originalPrice": 149,
+   "category": "配飾",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000006281/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000006281",
+   "sizes": [
+    "ONE SIZE"
+   ],
+   "code": "361369"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "平腳短褲 479487 / 483997 /",
+   "price": 29,
+   "originalPrice": 49,
+   "category": "內衣．襪子",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000057631/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000057631",
+   "sizes": [
+    "S–XL"
+   ],
+   "code": "486872"
+  },
+  {
+   "brand": "GU",
+   "name": "Style-Dry Boxer Briefs/Striped Waistband",
+   "price": 39,
+   "originalPrice": null,
+   "category": "內衣．襪子",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000005526/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000005526",
+   "sizes": [
+    "S–XXL"
+   ],
+   "code": "358924"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "麻質混紡輕便短褲 (褲內襠長 16.5-20cm)",
+   "price": 59,
+   "originalPrice": 149,
+   "category": "居家服",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000056688/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000056688",
+   "sizes": [
+    "XS–3XL"
+   ],
+   "code": "482260"
+  },
+  {
+   "brand": "GU",
+   "name": "Sweat Lounge Set/L/PEANUTS3",
+   "price": 249,
+   "originalPrice": null,
+   "category": "居家服",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000007007/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000007007",
+   "sizes": [
+    "XS–XXL"
+   ],
+   "code": "363431"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "雙面羽絨短版外套",
+   "price": 599,
+   "originalPrice": 699,
+   "category": "外套",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000056939/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000056939",
+   "sizes": [
+    "XS–XXL"
+   ],
+   "code": "487424"
+  },
+  {
+   "brand": "GU",
+   "name": "Smooth Sweat Full-Zip Hoodie/MN",
+   "price": 249,
+   "originalPrice": null,
+   "category": "外套",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000007166/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000007166",
+   "sizes": [
+    "XS–3XL"
+   ],
+   "code": "361893"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "U AIRism 棉質寬鬆圓領 T 恤 [長袖] 475349 / 479781 / 485562 / 486102 /",
+   "price": 149,
+   "originalPrice": null,
+   "category": "上衣",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000057093/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000057093",
+   "sizes": [
+    "XS–4XL"
+   ],
+   "code": "489924"
+  },
+  {
+   "brand": "GU",
+   "name": "Sweatshirt/Pokemon",
+   "price": 99,
+   "originalPrice": 199,
+   "category": "上衣",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000006783/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000006783",
+   "sizes": [
+    "S"
+   ],
+   "code": "361587"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "法蘭絨恤衫 [長袖]",
+   "price": 149,
+   "originalPrice": 249,
+   "category": "上衣",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000056792/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000056792",
+   "sizes": [
+    "XS–3XL"
+   ],
+   "code": "488795"
+  },
+  {
+   "brand": "GU",
+   "name": "Oversized Shirt/UL",
+   "price": 79,
+   "originalPrice": 149,
+   "category": "上衣",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000006402/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000006402",
+   "sizes": [
+    "XS–XL"
+   ],
+   "code": "361712"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "PEANUTS 衛衣",
+   "price": 199,
+   "originalPrice": null,
+   "category": "上衣",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000057144/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000057144",
+   "sizes": [
+    "XS–4XL"
+   ],
+   "code": "489981"
+  },
+  {
+   "brand": "GU",
+   "name": "Smooth Sweat 3D Barrel Pants/MN 較長版",
+   "price": 199,
+   "originalPrice": null,
+   "category": "上衣",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000006345/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000006345",
+   "sizes": [
+    "XS–3XL"
+   ],
+   "code": "361129"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "3D Knit 樽領針織衫",
+   "price": 99,
+   "originalPrice": 249,
+   "category": "針織",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000057161/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000057161",
+   "sizes": [
+    "S–XXL"
+   ],
+   "code": "491365"
+  },
+  {
+   "brand": "GU",
+   "name": "Wide Sleeve Striped Sweater/PF",
+   "price": 59,
+   "originalPrice": 199,
+   "category": "針織",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000006742/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000006742",
+   "sizes": [
+    "XS–XXL"
+   ],
+   "code": "361528"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "繭形褲 (燈芯絨) (褲內襠長 74-77cm)",
+   "price": 149,
+   "originalPrice": 299,
+   "category": "褲裝",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000057024/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000057024",
+   "sizes": [
+    "28inch–34inch"
+   ],
+   "code": "487207"
+  },
+  {
+   "brand": "GU",
+   "name": "Straight Jeans/PF",
+   "price": 199,
+   "originalPrice": null,
+   "category": "褲裝",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000006432/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000006432",
+   "sizes": [
+    "XS–3XL"
+   ],
+   "code": "360398"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "弧形迷你肩背包 481610 /",
+   "price": 99,
+   "originalPrice": null,
+   "category": "配飾",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000056310/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000056310",
+   "sizes": [
+    "One Size"
+   ],
+   "code": "486458"
+  },
+  {
+   "brand": "GU",
+   "name": "Nylon Combination Flat Sole Sneakers/ST",
+   "price": 79,
+   "originalPrice": 199,
+   "category": "鞋款",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000007219/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000007219",
+   "sizes": [
+    "23.0cm–28.0cm"
+   ],
+   "code": "361081"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "平腳短褲",
+   "price": 29,
+   "originalPrice": 49,
+   "category": "內衣．襪子",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000057654/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000057654",
+   "sizes": [
+    "S–M"
+   ],
+   "code": "486867"
+  },
+  {
+   "brand": "GU",
+   "name": "Waist Bag/ST",
+   "price": 59,
+   "originalPrice": 149,
+   "category": "配飾",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000006271/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000006271",
+   "sizes": [
+    "ONE SIZE"
+   ],
+   "code": "361368"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "彈性輕便短褲 (褲內襠長 19-22.5cm) 467223 / 474123 /",
+   "price": 149,
+   "originalPrice": null,
+   "category": "居家服",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000055473/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000055473",
+   "sizes": [
+    "XS–3XL"
+   ],
+   "code": "481584"
+  },
+  {
+   "brand": "GU",
+   "name": "Boxer Briefs",
+   "price": 39,
+   "originalPrice": null,
+   "category": "內衣．襪子",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000005529/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000005529",
+   "sizes": [
+    "S–XXL"
+   ],
+   "code": "358941"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "Hybrid 羽絨短版外套",
+   "price": 399,
+   "originalPrice": 699,
+   "category": "外套",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000056795/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000056795",
+   "sizes": [
+    "XS–XL"
+   ],
+   "code": "487882"
+  },
+  {
+   "brand": "GU",
+   "name": "Sweat Lounge Set/L/PEANUTS2",
+   "price": 249,
+   "originalPrice": null,
+   "category": "居家服",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000007008/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000007008",
+   "sizes": [
+    "XS–XXL"
+   ],
+   "code": "363430"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "U AIRism 棉質寬鬆圓領 T 恤 [長袖]",
+   "price": 99,
+   "originalPrice": 149,
+   "category": "上衣",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000057552/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000057552",
+   "sizes": [
+    "XS–4XL"
+   ],
+   "code": "486102"
+  },
+  {
+   "brand": "GU",
+   "name": "Faux Leather Zip Up Jacket/CL",
+   "price": 399,
+   "originalPrice": null,
+   "category": "外套",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000007175/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000007175",
+   "sizes": [
+    "XS–3XL"
+   ],
+   "code": "362099"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "法蘭絨恤衫 [長袖]",
+   "price": 199,
+   "originalPrice": null,
+   "category": "上衣",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000056573/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000056573",
+   "sizes": [
+    "XS–3XL"
+   ],
+   "code": "486599"
+  },
+  {
+   "brand": "GU",
+   "name": "Half-Zip Fleece Pullover/Pokemon",
+   "price": 149,
+   "originalPrice": 199,
+   "category": "上衣",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000006782/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000006782",
+   "sizes": [
+    "XL–XXL"
+   ],
+   "code": "361730"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "PEANUTS 衛衣",
+   "price": 199,
+   "originalPrice": null,
+   "category": "上衣",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000057146/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000057146",
+   "sizes": [
+    "XS–4XL"
+   ],
+   "code": "489982"
+  },
+  {
+   "brand": "GU",
+   "name": "Flannel Shirt/Checked2/PF",
+   "price": 99,
+   "originalPrice": 149,
+   "category": "上衣",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000006582/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000006582",
+   "sizes": [
+    "XS–3XL"
+   ],
+   "code": "360390"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "3D Knit V 領針織衫",
+   "price": 99,
+   "originalPrice": 249,
+   "category": "針織",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000057157/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000057157",
+   "sizes": [
+    "XS–XXL"
+   ],
+   "code": "492577"
+  },
+  {
+   "brand": "GU",
+   "name": "Smooth Sweat 3D Barrel Pants/MN",
+   "price": 199,
+   "originalPrice": null,
+   "category": "上衣",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000007221/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000007221",
+   "sizes": [
+    "XS–3XL"
+   ],
+   "code": "362058"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "BAGGY 繭形牛仔褲 (褲內襠長 75cm) 487973 / 482280 / 490633 / 479000 /",
+   "price": 299,
+   "originalPrice": null,
+   "category": "褲裝",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000057337/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000057337",
+   "sizes": [
+    "21inch–29inch"
+   ],
+   "code": "491506"
+  },
+  {
+   "brand": "GU",
+   "name": "Elbow Patched Crew Neck Sweater/UL",
+   "price": 79,
+   "originalPrice": 199,
+   "category": "針織",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000006740/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000006740",
+   "sizes": [
+    "S–XL"
+   ],
+   "code": "361305"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "購物袋 487523 /",
+   "price": 20,
+   "originalPrice": null,
+   "category": "配飾",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000057463/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000057463",
+   "sizes": [
+    "M–L"
+   ],
+   "code": "491202"
+  },
+  {
+   "brand": "GU",
+   "name": "Straight Jeans/PF 較長版",
+   "price": 199,
+   "originalPrice": null,
+   "category": "褲裝",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000006431/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000006431",
+   "sizes": [
+    "XS–3XL"
+   ],
+   "code": "360399"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "平腳短褲 490810 /",
+   "price": 49,
+   "originalPrice": null,
+   "category": "內衣．襪子",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000056213/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000056213",
+   "sizes": [
+    "S–3XL"
+   ],
+   "code": "488929"
+  },
+  {
+   "brand": "GU",
+   "name": "Color Canvas Sneakers/PF",
+   "price": 79,
+   "originalPrice": 149,
+   "category": "鞋款",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000007220/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000007220",
+   "sizes": [
+    "23.0cm–28.0cm"
+   ],
+   "code": "361086"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "輕型羽絨蓬鬆外套",
+   "price": 399,
+   "originalPrice": 599,
+   "category": "外套",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000056935/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000056935",
+   "sizes": [
+    "XS–3XL"
+   ],
+   "code": "486177"
+  },
+  {
+   "brand": "GU",
+   "name": "Reusable Bag /Cotton/M",
+   "price": 20,
+   "originalPrice": null,
+   "category": "配飾",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000003177/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000003177",
+   "sizes": [
+    "ONE SIZE"
+   ],
+   "code": "352742"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "U AIRism 棉質條紋寬鬆圓領 T 恤 [長袖] 487505 /",
+   "price": 99,
+   "originalPrice": 149,
+   "category": "上衣",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000056284/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000056284",
+   "sizes": [
+    "XS–4XL"
+   ],
+   "code": "486103"
+  },
+  {
+   "brand": "GU",
+   "name": "Woven Boxers/Flower/CL",
+   "price": 39,
+   "originalPrice": null,
+   "category": "內衣．襪子",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000006349/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000006349",
+   "sizes": [
+    "S–XXL"
+   ],
+   "code": "361565"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "法蘭絨恤衫 [長袖]",
+   "price": 149,
+   "originalPrice": 199,
+   "category": "上衣",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000056584/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000056584",
+   "sizes": [
+    "XS–3XL"
+   ],
+   "code": "486604"
+  },
+  {
+   "brand": "GU",
+   "name": "Sweat Lounge Set/L/PEANUTS1",
+   "price": 249,
+   "originalPrice": null,
+   "category": "居家服",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000007009/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000007009",
+   "sizes": [
+    "XS–XXL"
+   ],
+   "code": "362636"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "PEANUTS 衛衣",
+   "price": 199,
+   "originalPrice": null,
+   "category": "上衣",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000057150/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000057150",
+   "sizes": [
+    "XS–4XL"
+   ],
+   "code": "489984"
+  },
+  {
+   "brand": "GU",
+   "name": "Chunky Knit Full-Zip Jacket/UL",
+   "price": 199,
+   "originalPrice": 249,
+   "category": "外套",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000006745/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000006745",
+   "sizes": [
+    "XS–3XL"
+   ],
+   "code": "361466"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "3D Knit 船領針織衫",
+   "price": 99,
+   "originalPrice": 249,
+   "category": "針織",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000057159/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000057159",
+   "sizes": [
+    "S–XL"
+   ],
+   "code": "491362"
+  },
+  {
+   "brand": "GU",
+   "name": "Sweatshirt/JOJO Bizarre Adventure",
+   "price": 249,
+   "originalPrice": null,
+   "category": "上衣",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000007027/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000007027",
+   "sizes": [
+    "XS–XXL"
+   ],
+   "code": "360444"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "BAGGY 繭形牛仔褲 (褲內襠長 75cm) 487973 /",
+   "price": 199,
+   "originalPrice": 299,
+   "category": "褲裝",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000057633/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000057633",
+   "sizes": [
+    "21inch–29inch"
+   ],
+   "code": "491506"
+  },
+  {
+   "brand": "GU",
+   "name": "Easy Care Broadcloth Shirt/Checked/CL (Relaxed Fit)​",
+   "price": 79,
+   "originalPrice": 149,
+   "category": "上衣",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000006405/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000006405",
+   "sizes": [
+    "XS–XXL"
+   ],
+   "code": "361590"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "禮品袋 484719 / 487524 / 480059 /",
+   "price": 20,
+   "originalPrice": null,
+   "category": "配飾",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000057493/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000057493",
+   "sizes": [
+    "S–L"
+   ],
+   "code": "491203"
+  },
+  {
+   "brand": "GU",
+   "name": "Chunky Knit High Neck Sweater/CL",
+   "price": 79,
+   "originalPrice": 199,
+   "category": "針織",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000006995/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000006995",
+   "sizes": [
+    "S–XL"
+   ],
+   "code": "360417"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "平腳短褲",
+   "price": 49,
+   "originalPrice": null,
+   "category": "內衣．襪子",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000056229/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000056229",
+   "sizes": [
+    "S–3XL"
+   ],
+   "code": "486866"
+  },
+  {
+   "brand": "GU",
+   "name": "Super Wide Jeans/PF 較短版",
+   "price": 199,
+   "originalPrice": null,
+   "category": "褲裝",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000006667/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000006667",
+   "sizes": [
+    "XS–3XL"
+   ],
+   "code": "362205"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "超輕型羽絨外套",
+   "price": 499,
+   "originalPrice": null,
+   "category": "外套",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000057480/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000057480",
+   "sizes": [
+    "XS–4XL"
+   ],
+   "code": "492390"
+  },
+  {
+   "brand": "GU",
+   "name": "Nylon Combination Flat Sole Sneakers/ST",
+   "price": 199,
+   "originalPrice": null,
+   "category": "鞋款",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000006466/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000006466",
+   "sizes": [
+    "23.0cm–28.0cm"
+   ],
+   "code": "361081"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "U AIRism 棉質寬鬆圓領 T 恤 [長袖] 479781 /",
+   "price": 79,
+   "originalPrice": 149,
+   "category": "上衣",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000057229/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000057229",
+   "sizes": [
+    "XS–M"
+   ],
+   "code": "485562"
+  },
+  {
+   "brand": "GU",
+   "name": "Reusable Bag/Cotton/M",
+   "price": 20,
+   "originalPrice": null,
+   "category": "配飾",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000003904/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000003904",
+   "sizes": [
+    "ONE SIZE"
+   ],
+   "code": "356871"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "法蘭絨恤衫 [長袖]",
+   "price": 149,
+   "originalPrice": 249,
+   "category": "上衣",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000056789/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000056789",
+   "sizes": [
+    "XS–3XL"
+   ],
+   "code": "488794"
+  },
+  {
+   "brand": "GU",
+   "name": "Boxer Briefs/Dog/ST",
+   "price": 39,
+   "originalPrice": null,
+   "category": "內衣．襪子",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000006329/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000006329",
+   "sizes": [
+    "S–XXL"
+   ],
+   "code": "360746"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "PEANUTS 衛衣",
+   "price": 199,
+   "originalPrice": null,
+   "category": "上衣",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000057149/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000057149",
+   "sizes": [
+    "XS–4XL"
+   ],
+   "code": "489983"
+  },
+  {
+   "brand": "GU",
+   "name": "Marshmallow Feel Lounge Set/L/Harry Potter1",
+   "price": 249,
+   "originalPrice": null,
+   "category": "居家服",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000007053/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000007053",
+   "sizes": [
+    "XS–XXL"
+   ],
+   "code": "361235"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "3D Knit 中高領針織衫",
+   "price": 99,
+   "originalPrice": 249,
+   "category": "針織",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000057160/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000057160",
+   "sizes": [
+    "XS–XL"
+   ],
+   "code": "491363"
+  },
+  {
+   "brand": "GU",
+   "name": "Heavy Weight Sweat Full-zip Hoodie/MUSIC/PF",
+   "price": 299,
+   "originalPrice": null,
+   "category": "外套",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000006304/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000006304",
+   "sizes": [
+    "S–XXL"
+   ],
+   "code": "361482"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "BAGGY 繭形牛仔褲 (較短款式) (褲內襠長 70cm) 488701 / 484808 /",
+   "price": 299,
+   "originalPrice": null,
+   "category": "褲裝",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000057338/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000057338",
+   "sizes": [
+    "21inch–29inch"
+   ],
+   "code": "491508"
+  },
+  {
+   "brand": "GU",
+   "name": "Sweatshirt/Pokemon",
+   "price": 99,
+   "originalPrice": 199,
+   "category": "上衣",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000006784/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000006784",
+   "sizes": [
+    "XS–XXL"
+   ],
+   "code": "361587"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "弧形迷你肩背包",
+   "price": 99,
+   "originalPrice": null,
+   "category": "配飾",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000057434/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000057434",
+   "sizes": [
+    "One Size"
+   ],
+   "code": "489570"
+  },
+  {
+   "brand": "GU",
+   "name": "Easy Care Broadcloth Shirt/CL (Relaxed Fit)",
+   "price": 79,
+   "originalPrice": 149,
+   "category": "上衣",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000007154/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000007154",
+   "sizes": [
+    "XS–3XL"
+   ],
+   "code": "360697"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "平腳短褲 482590 / 486867 / 490805 /",
+   "price": 49,
+   "originalPrice": null,
+   "category": "內衣．襪子",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000053662/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000053662",
+   "sizes": [
+    "S–3XL"
+   ],
+   "code": "479488"
+  },
+  {
+   "brand": "GU",
+   "name": "Fine Gauge Knit Turtleneck Sweater/MN",
+   "price": 79,
+   "originalPrice": 149,
+   "category": "針織",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000006601/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000006601",
+   "sizes": [
+    "S–XL"
+   ],
+   "code": "361377"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "Hybrid 羽絨連帽外套 478277 /",
+   "price": 599,
+   "originalPrice": 799,
+   "category": "外套",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000057056/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000057056",
+   "sizes": [
+    "XS–3XL"
+   ],
+   "code": "488344"
+  },
+  {
+   "brand": "GU",
+   "name": "Super Wide Jeans/PF",
+   "price": 199,
+   "originalPrice": null,
+   "category": "褲裝",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000006423/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000006423",
+   "sizes": [
+    "XS–3XL"
+   ],
+   "code": "360392"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "柔軟磨毛圓領 T 恤 [長袖] 479783 /",
+   "price": 79,
+   "originalPrice": 99,
+   "category": "上衣",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000057564/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000057564",
+   "sizes": [
+    "XS–4XL"
+   ],
+   "code": "486106"
+  },
+  {
+   "brand": "GU",
+   "name": "Corduroy Cap/CL",
+   "price": 49,
+   "originalPrice": 99,
+   "category": "配飾",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000006769/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000006769",
+   "sizes": [
+    "ONE SIZE"
+   ],
+   "code": "361522"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "法蘭絨恤衫 [長袖]",
+   "price": 199,
+   "originalPrice": null,
+   "category": "上衣",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000056565/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000056565",
+   "sizes": [
+    "XS–3XL"
+   ],
+   "code": "486596"
+  },
+  {
+   "brand": "GU",
+   "name": "Style-Dry Boxer Briefs/Striped Mesh",
+   "price": 39,
+   "originalPrice": null,
+   "category": "內衣．襪子",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000006339/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000006339",
+   "sizes": [
+    "S–XXL"
+   ],
+   "code": "358926"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "寬鬆休閒連帽衛衣 479945 / 479853 / 482309 / 486124 /",
+   "price": 249,
+   "originalPrice": null,
+   "category": "上衣",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000057458/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000057458",
+   "sizes": [
+    "XS–4XL"
+   ],
+   "code": "489933"
+  },
+  {
+   "brand": "GU",
+   "name": "Marshmallow Feel Lounge Set/L/Harry Potter2",
+   "price": 249,
+   "originalPrice": null,
+   "category": "居家服",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000007052/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000007052",
+   "sizes": [
+    "XS–XXL"
+   ],
+   "code": "361235"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "3D Knit V 領針織衫",
+   "price": 99,
+   "originalPrice": 249,
+   "category": "針織",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000057156/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000057156",
+   "sizes": [
+    "XS–XXL"
+   ],
+   "code": "491361"
+  },
+  {
+   "brand": "GU",
+   "name": "Heavy Weight Sweat Full-zip Hoodie/MUSIC/PF",
+   "price": 299,
+   "originalPrice": null,
+   "category": "外套",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000006298/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000006298",
+   "sizes": [
+    "XS–XL"
+   ],
+   "code": "361482"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "BAGGY 繭形牛仔褲 (較短款式) (褲內襠長 70cm) 488701 /",
+   "price": 199,
+   "originalPrice": 299,
+   "category": "褲裝",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000057625/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000057625",
+   "sizes": [
+    "21inch–29inch"
+   ],
+   "code": "491508"
+  },
+  {
+   "brand": "GU",
+   "name": "Half-Zip Fleece Pullover/Pokemon",
+   "price": 149,
+   "originalPrice": 199,
+   "category": "上衣",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000006781/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000006781",
+   "sizes": [
+    "XS–XXL"
+   ],
+   "code": "361730"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "輕型收納式背包",
+   "price": 149,
+   "originalPrice": null,
+   "category": "配飾",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000057400/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000057400",
+   "sizes": [
+    "One Size"
+   ],
+   "code": "492119"
+  },
+  {
+   "brand": "GU",
+   "name": "Easy Care Broadcloth Shirt/Striped/CL (Relaxed Fit)",
+   "price": 79,
+   "originalPrice": 149,
+   "category": "上衣",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000007153/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000007153",
+   "sizes": [
+    "XS–XXL"
+   ],
+   "code": "360698"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "平腳短褲",
+   "price": 49,
+   "originalPrice": null,
+   "category": "內衣．襪子",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000057515/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000057515",
+   "sizes": [
+    "S–3XL"
+   ],
+   "code": "490808"
+  },
+  {
+   "brand": "GU",
+   "name": "Fine Gauge Knit Turtleneck Sweater/Stripe/CL",
+   "price": 79,
+   "originalPrice": 149,
+   "category": "針織",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000006743/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000006743",
+   "sizes": [
+    "S–XL"
+   ],
+   "code": "361785"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "防風企領外套 486167 /",
+   "price": 399,
+   "originalPrice": null,
+   "category": "外套",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000057371/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000057371",
+   "sizes": [
+    "XS–3XL"
+   ],
+   "code": "490443"
+  },
+  {
+   "brand": "GU",
+   "name": "Super Wide Jeans/PF 較長版",
+   "price": 199,
+   "originalPrice": null,
+   "category": "褲裝",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000006428/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000006428",
+   "sizes": [
+    "XS–3XL"
+   ],
+   "code": "360393"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "柔軟針織搖粒絨圓領 T 恤 [長袖]",
+   "price": 129,
+   "originalPrice": null,
+   "category": "上衣",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000056713/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000056713",
+   "sizes": [
+    "XS–4XL"
+   ],
+   "code": "486111"
+  },
+  {
+   "brand": "GU",
+   "name": "Ribbed Beanie/ST",
+   "price": 79,
+   "originalPrice": null,
+   "category": "配飾",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000006584/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000006584",
+   "sizes": [
+    "ONE SIZE"
+   ],
+   "code": "360782"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "法蘭絨恤衫 [長袖]",
+   "price": 149,
+   "originalPrice": 249,
+   "category": "上衣",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000056668/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000056668",
+   "sizes": [
+    "XS–3XL"
+   ],
+   "code": "488795"
+  },
+  {
+   "brand": "GU",
+   "name": "Boxer Briefs/Denim Look/ST",
+   "price": 39,
+   "originalPrice": null,
+   "category": "內衣．襪子",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000006331/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000006331",
+   "sizes": [
+    "S–XXL"
+   ],
+   "code": "360744"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "STUDIO GHIBLI 衛衣",
+   "price": 199,
+   "originalPrice": null,
+   "category": "上衣",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000053572/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000053572",
+   "sizes": [
+    "XS–3XL"
+   ],
+   "code": "480346"
+  },
+  {
+   "brand": "GU",
+   "name": "Marshmallow Feel Lounge Set/L/Harry Potter3",
+   "price": 249,
+   "originalPrice": null,
+   "category": "居家服",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000007051/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000007051",
+   "sizes": [
+    "XS–XXL"
+   ],
+   "code": "361235"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "3D Knit 中高領針織衫",
+   "price": 199,
+   "originalPrice": 249,
+   "category": "針織",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000056821/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000056821",
+   "sizes": [
+    "XS–XL"
+   ],
+   "code": "486082"
+  },
+  {
+   "brand": "GU",
+   "name": "Milano Ribbed Full-Zip Knitted Jacket/ST",
+   "price": 149,
+   "originalPrice": 199,
+   "category": "外套",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000006824/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000006824",
+   "sizes": [
+    "XS–XXL"
+   ],
+   "code": "361757"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "絨面繭形褲 (褲內襠長 70-74cm)",
+   "price": 199,
+   "originalPrice": 249,
+   "category": "褲裝",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000056711/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000056711",
+   "sizes": [
+    "XS–XXL"
+   ],
+   "code": "489191"
+  },
+  {
+   "brand": "GU",
+   "name": "Heavy Weight Sweatshirt/ST",
+   "price": 129,
+   "originalPrice": 199,
+   "category": "上衣",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000006818/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000006818",
+   "sizes": [
+    "XS–XXL"
+   ],
+   "code": "360441"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "茄士咩針織帽子",
+   "price": 149,
+   "originalPrice": 199,
+   "category": "配飾",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000056728/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000056728",
+   "sizes": [
+    "One Size"
+   ],
+   "code": "486755"
+  },
+  {
+   "brand": "GU",
+   "name": "Easy Care Broadcloth Shirt/CL (Relaxed Fit)",
+   "price": 149,
+   "originalPrice": null,
+   "category": "上衣",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000007131/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000007131",
+   "sizes": [
+    "XS–3XL"
+   ],
+   "code": "361861"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "平腳短褲",
+   "price": 49,
+   "originalPrice": null,
+   "category": "內衣．襪子",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000057512/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000057512",
+   "sizes": [
+    "S–3XL"
+   ],
+   "code": "490804"
+  },
+  {
+   "brand": "GU",
+   "name": "Fine Gauge Knit Crew Neck Sweater/MN",
+   "price": 79,
+   "originalPrice": 149,
+   "category": "針織",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000006444/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000006444",
+   "sizes": [
+    "XS–XL"
+   ],
+   "code": "360409"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "搖粒絨拉鏈外套",
+   "price": 199,
+   "originalPrice": null,
+   "category": "外套",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000056827/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000056827",
+   "sizes": [
+    "XS–4XL"
+   ],
+   "code": "486115"
+  },
+  {
+   "brand": "GU",
+   "name": "Super Wide Jeans/PF 較長版",
+   "price": 59,
+   "originalPrice": 199,
+   "category": "褲裝",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000007075/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000007075",
+   "sizes": [
+    "XS–L"
+   ],
+   "code": "360393"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "U AIRism 棉質寬鬆圓領 T 恤 484363 /",
+   "price": 79,
+   "originalPrice": 149,
+   "category": "上衣",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000057446/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000057446",
+   "sizes": [
+    "XS–4XL"
+   ],
+   "code": "482295"
+  },
+  {
+   "brand": "GU",
+   "name": "Flight Cap/UL",
+   "price": 79,
+   "originalPrice": 149,
+   "category": "配飾",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000006999/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000006999",
+   "sizes": [
+    "ONE SIZE"
+   ],
+   "code": "361299"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "法蘭絨恤衫 [長袖]",
+   "price": 199,
+   "originalPrice": null,
+   "category": "上衣",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000056562/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000056562",
+   "sizes": [
+    "XS–3XL"
+   ],
+   "code": "486595"
+  },
+  {
+   "brand": "GU",
+   "name": "Woven Boxers/Checked/CL",
+   "price": 39,
+   "originalPrice": null,
+   "category": "內衣．襪子",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000006338/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000006338",
+   "sizes": [
+    "S–XXL"
+   ],
+   "code": "360761"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "寬鬆休閒長褲 (褲內襠長 66-72cm)  479854 / 482314 / 486303 /",
+   "price": 199,
+   "originalPrice": null,
+   "category": "上衣",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000057231/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000057231",
+   "sizes": [
+    "XS–4XL"
+   ],
+   "code": "489960"
+  },
+  {
+   "brand": "GU",
+   "name": "Marshmallow Feel Lounge Set/L/Harry Potter4",
+   "price": 249,
+   "originalPrice": null,
+   "category": "居家服",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000007050/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000007050",
+   "sizes": [
+    "XS–XXL"
+   ],
+   "code": "361235"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "雙面織紋圓領針織衫",
+   "price": 199,
+   "originalPrice": 249,
+   "category": "針織",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000056824/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000056824",
+   "sizes": [
+    "XS–L"
+   ],
+   "code": "488758"
+  },
+  {
+   "brand": "GU",
+   "name": "Corduroy Jacket/CL",
+   "price": 99,
+   "originalPrice": 499,
+   "category": "外套",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000006764/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000006764",
+   "sizes": [
+    "S–L"
+   ],
+   "code": "360563"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "繭形褲 (褲內襠長 70-72cm) 486980 / 482287 /",
+   "price": 249,
+   "originalPrice": null,
+   "category": "褲裝",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000057303/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000057303",
+   "sizes": [
+    "XS–XXL"
+   ],
+   "code": "491531"
+  },
+  {
+   "brand": "GU",
+   "name": "Heavy Weight Sweatshirt/H.Yokochi3",
+   "price": 199,
+   "originalPrice": null,
+   "category": "上衣",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000006940/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000006940",
+   "sizes": [
+    "XS–XXL"
+   ],
+   "code": "361877"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "HEATTECH 羅紋帽",
+   "price": 99,
+   "originalPrice": null,
+   "category": "配飾",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000056965/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000056965",
+   "sizes": [
+    "One Size"
+   ],
+   "code": "486191"
+  },
+  {
+   "brand": "GU",
+   "name": "Easy Care Broadcloth Shirt/Striped/CL",
+   "price": 149,
+   "originalPrice": null,
+   "category": "上衣",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000007143/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000007143",
+   "sizes": [
+    "XS–3XL"
+   ],
+   "code": "361862"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "平腳短褲",
+   "price": 49,
+   "originalPrice": null,
+   "category": "內衣．襪子",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000057518/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000057518",
+   "sizes": [
+    "S–3XL"
+   ],
+   "code": "492322"
+  },
+  {
+   "brand": "GU",
+   "name": "Fine Gauge Knit Skipper Polo Shirt/CL",
+   "price": 149,
+   "originalPrice": null,
+   "category": "針織",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000007189/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000007189",
+   "sizes": [
+    "S–XL"
+   ],
+   "code": "362413"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "牛仔外套",
+   "price": 399,
+   "originalPrice": null,
+   "category": "外套",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000056449/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000056449",
+   "sizes": [
+    "XS–3XL"
+   ],
+   "code": "488726"
+  },
+  {
+   "brand": "GU",
+   "name": "Denim wide cargo pants/UL",
+   "price": 59,
+   "originalPrice": 199,
+   "category": "褲裝",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000007079/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000007079",
+   "sizes": [
+    "S–XL"
+   ],
+   "code": "360421"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "AIRism 棉質 T 恤 [無袖] 475363 /",
+   "price": 99,
+   "originalPrice": null,
+   "category": "上衣",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000055421/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000055421",
+   "sizes": [
+    "XS–4XL"
+   ],
+   "code": "482760"
+  },
+  {
+   "brand": "GU",
+   "name": "Shaggy Jet Cap/CL",
+   "price": 49,
+   "originalPrice": 99,
+   "category": "配飾",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000006574/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000006574",
+   "sizes": [
+    "ONE SIZE"
+   ],
+   "code": "360795"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "法蘭絨恤衫 [長袖]",
+   "price": 199,
+   "originalPrice": null,
+   "category": "上衣",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000056783/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000056783",
+   "sizes": [
+    "XS–3XL"
+   ],
+   "code": "486599"
+  },
+  {
+   "brand": "GU",
+   "name": "Boxer Briefs/Dog2/ST",
+   "price": 39,
+   "originalPrice": null,
+   "category": "內衣．襪子",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000006658/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000006658",
+   "sizes": [
+    "S–XXL"
+   ],
+   "code": "360747"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "寬鬆休閒長褲 (較長款式) (褲內襠長 70-76cm) 489418 /",
+   "price": 199,
+   "originalPrice": null,
+   "category": "上衣",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000057497/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000057497",
+   "sizes": [
+    "XS–4XL"
+   ],
+   "code": "489961"
+  },
+  {
+   "brand": "GU",
+   "name": "Heavy Weight Sweat Full-zip Hoodie/MUSIC/PF",
+   "price": 299,
+   "originalPrice": null,
+   "category": "外套",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000006302/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000006302",
+   "sizes": [
+    "XS–XL"
+   ],
+   "code": "361482"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "圓領針織衫",
+   "price": 249,
+   "originalPrice": null,
+   "category": "針織",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000057436/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000057436",
+   "sizes": [
+    "S–XL"
+   ],
+   "code": "490526"
+  },
+  {
+   "brand": "GU",
+   "name": "Heavy Weight Sweatshirt/H.Yokochi2",
+   "price": 199,
+   "originalPrice": null,
+   "category": "上衣",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000006941/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000006941",
+   "sizes": [
+    "XS–XXL"
+   ],
+   "code": "361876"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "繭形褲 (褲內襠長 70-72cm) 482287 / 483722 /",
+   "price": 199,
+   "originalPrice": 249,
+   "category": "褲裝",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000057650/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000057650",
+   "sizes": [
+    "XS–XXL"
+   ],
+   "code": "486980"
+  },
+  {
+   "brand": "GU",
+   "name": "Easy Care Broadcloth Shirt/Checked/CL",
+   "price": 149,
+   "originalPrice": null,
+   "category": "上衣",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000007128/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000007128",
+   "sizes": [
+    "XS–3XL"
+   ],
+   "code": "361863"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "HEATTECH 麻花針織帽子",
+   "price": 99,
+   "originalPrice": null,
+   "category": "配飾",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000056951/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000056951",
+   "sizes": [
+    "One Size"
+   ],
+   "code": "486756"
+  },
+  {
+   "brand": "GU",
+   "name": "Fine Gauge Knit Striped Skipper Polo Shirt/CL",
+   "price": 149,
+   "originalPrice": null,
+   "category": "針織",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000007188/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000007188",
+   "sizes": [
+    "S–XL"
+   ],
+   "code": "363174"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "平腳短褲",
+   "price": 29,
+   "originalPrice": 49,
+   "category": "內衣．襪子",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000057626/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000057626",
+   "sizes": [
+    "S"
+   ],
+   "code": "474215"
+  },
+  {
+   "brand": "GU",
+   "name": "Denim Wide Cargo Pants/UL 較長版",
+   "price": 59,
+   "originalPrice": 199,
+   "category": "褲裝",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000007081/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000007081",
+   "sizes": [
+    "S–M"
+   ],
+   "code": "362646"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "哈靈頓外套 484610 / 487318 /",
+   "price": 399,
+   "originalPrice": null,
+   "category": "外套",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000057244/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000057244",
+   "sizes": [
+    "XS–3XL"
+   ],
+   "code": "493059"
+  },
+  {
+   "brand": "GU",
+   "name": "UV Protection Twill Cap/MUSIC1/PF",
+   "price": 49,
+   "originalPrice": 99,
+   "category": "配飾",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000006305/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000006305",
+   "sizes": [
+    "ONE SIZE"
+   ],
+   "code": "361292"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "SUPIMA 棉質 T 恤 465494 / 475357 / 482297 /",
+   "price": 99,
+   "originalPrice": null,
+   "category": "上衣",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000057331/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000057331",
+   "sizes": [
+    "XS–4XL"
+   ],
+   "code": "489931"
+  },
+  {
+   "brand": "GU",
+   "name": "Boxer briefs/striped waistband/ST",
+   "price": 39,
+   "originalPrice": null,
+   "category": "內衣．襪子",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000006335/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000006335",
+   "sizes": [
+    "S–XXL"
+   ],
+   "code": "360742"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "法蘭絨恤衫 [長袖]",
+   "price": 199,
+   "originalPrice": null,
+   "category": "上衣",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000056567/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000056567",
+   "sizes": [
+    "XS–3XL"
+   ],
+   "code": "486597"
+  },
+  {
+   "brand": "GU",
+   "name": "Cotton Boxy Zip-Up Jacket/CL",
+   "price": 249,
+   "originalPrice": null,
+   "category": "外套",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000007090/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000007090",
+   "sizes": [
+    "XS–3XL"
+   ],
+   "code": "362276"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "保暖厚休閒長褲 (褲內襠長 70-76cm)",
+   "price": 149,
+   "originalPrice": 199,
+   "category": "上衣",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000056835/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000056835",
+   "sizes": [
+    "XS–4XL"
+   ],
+   "code": "486107"
+  },
+  {
+   "brand": "GU",
+   "name": "Heavy Weight Sweatshirt/H.Yokochi4",
+   "price": 199,
+   "originalPrice": null,
+   "category": "上衣",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000006939/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000006939",
+   "sizes": [
+    "XS–XXL"
+   ],
+   "code": "361878"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "可機洗 3D Knit 圓領針織衫",
+   "price": 249,
+   "originalPrice": null,
+   "category": "針織",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000057431/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000057431",
+   "sizes": [
+    "S–XL"
+   ],
+   "code": "490525"
+  },
+  {
+   "brand": "GU",
+   "name": "Dry Oversized Polo Shirt/Halfslv/Stripe/ST",
+   "price": 39,
+   "originalPrice": 99,
+   "category": "上衣",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000006253/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000006253",
+   "sizes": [
+    "XS"
+   ],
+   "code": "361581"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "繭形褲 (較長款式) (褲內襠長 77cm) 484159 / 488852 /",
+   "price": 249,
+   "originalPrice": null,
+   "category": "褲裝",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000057386/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000057386",
+   "sizes": [
+    "XS–XXL"
+   ],
+   "code": "491532"
+  },
+  {
+   "brand": "GU",
+   "name": "Puffy Touch Knit Striped Crew Neck Sweater/PF",
+   "price": 99,
+   "originalPrice": 199,
+   "category": "針織",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000006615/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000006615",
+   "sizes": [
+    "XS–3XL"
+   ],
+   "code": "360555"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "羊毛混紡茄士咩針織帽子",
+   "price": 99,
+   "originalPrice": 199,
+   "category": "配飾",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000057111/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000057111",
+   "sizes": [
+    "One Size"
+   ],
+   "code": "488440"
+  },
+  {
+   "brand": "GU",
+   "name": "Denim Wide Cargo Pants/UL 較長版",
+   "price": 199,
+   "originalPrice": null,
+   "category": "褲裝",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000006642/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000006642",
+   "sizes": [
+    "XS–XL"
+   ],
+   "code": "362646"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "平腳內褲 482596 / 486873 / 490812 /",
+   "price": 49,
+   "originalPrice": null,
+   "category": "內衣．襪子",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000053995/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000053995",
+   "sizes": [
+    "S–3XL"
+   ],
+   "code": "479495"
+  },
+  {
+   "brand": "GU",
+   "name": "UV Protection Twill Cap/MUSIC1/PF",
+   "price": 49,
+   "originalPrice": 99,
+   "category": "配飾",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000006294/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000006294",
+   "sizes": [
+    "ONE SIZE"
+   ],
+   "code": "361292"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "抗 UV 可攜式連帽外套 482210 / 478228 / 475031 /",
+   "price": 299,
+   "originalPrice": null,
+   "category": "外套",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000056368/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000056368",
+   "sizes": [
+    "XS–4XL"
+   ],
+   "code": "486164"
+  },
+  {
+   "brand": "GU",
+   "name": "Woven Boxers/Small Pattern/CL",
+   "price": 39,
+   "originalPrice": null,
+   "category": "內衣．襪子",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000006354/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000006354",
+   "sizes": [
+    "S–L"
+   ],
+   "code": "360763"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "U 圓領 T 恤 485563 /",
+   "price": 59,
+   "originalPrice": 99,
+   "category": "上衣",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000057193/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000057193",
+   "sizes": [
+    "XS–4XL"
+   ],
+   "code": "482296"
+  },
+  {
+   "brand": "GU",
+   "name": "Heavy Weight Sweat Full-zip Hoodie/MUSIC/PF",
+   "price": 299,
+   "originalPrice": null,
+   "category": "外套",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000006300/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000006300",
+   "sizes": [
+    "XS–XL"
+   ],
+   "code": "361482"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "法蘭絨恤衫 [長袖]",
+   "price": 149,
+   "originalPrice": 199,
+   "category": "上衣",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000056570/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000056570",
+   "sizes": [
+    "XS–3XL"
+   ],
+   "code": "486598"
+  },
+  {
+   "brand": "GU",
+   "name": "Heavy Weight Sweatshirt/H.Yokochi1",
+   "price": 199,
+   "originalPrice": null,
+   "category": "上衣",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000006942/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000006942",
+   "sizes": [
+    "XS–XXL"
+   ],
+   "code": "360449"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "休閒長褲 (褲內襠長 65-71cm) 486120 /",
+   "price": 149,
+   "originalPrice": 199,
+   "category": "上衣",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000057376/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000057376",
+   "sizes": [
+    "XS–4XL"
+   ],
+   "code": "489958"
+  },
+  {
+   "brand": "GU",
+   "name": "Denim Boxy Shirt/CL",
+   "price": 149,
+   "originalPrice": null,
+   "category": "上衣",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000007308/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000007308",
+   "sizes": [
+    "XS–XXL"
+   ],
+   "code": "363464"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "3D Knit Polo 領針織衫",
+   "price": 99,
+   "originalPrice": 249,
+   "category": "針織",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000057158/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000057158",
+   "sizes": [
+    "XS–XXL"
+   ],
+   "code": "491360"
+  },
+  {
+   "brand": "GU",
+   "name": "Milano Ribbed Turtleneck Sweater/ST",
+   "price": 79,
+   "originalPrice": 199,
+   "category": "針織",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000006825/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000006825",
+   "sizes": [
+    "S–XL"
+   ],
+   "code": "361753"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "繭形褲 (較長款式) (褲內襠長 77cm) 484159 /",
+   "price": 199,
+   "originalPrice": 249,
+   "category": "褲裝",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000057646/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000057646",
+   "sizes": [
+    "XS–XXL"
+   ],
+   "code": "488852"
+  },
+  {
+   "brand": "GU",
+   "name": "Wide Cargo Pants/UL",
+   "price": 199,
+   "originalPrice": null,
+   "category": "褲裝",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000007174/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000007174",
+   "sizes": [
+    "XS–3XL"
+   ],
+   "code": "362060"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "抗 UV 帽子 481632 / 486194 /",
+   "price": 149,
+   "originalPrice": null,
+   "category": "配飾",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000057363/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000057363",
+   "sizes": [
+    "One Size"
+   ],
+   "code": "489605"
+  },
+  {
+   "brand": "GU",
+   "name": "UV Protection Twill Cap/MUSIC1/PF",
+   "price": 49,
+   "originalPrice": 99,
+   "category": "配飾",
+   "image": "https://www.gu-global.com/hk/hmall/test/u0000000006290/main/first/561/1.jpg",
+   "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000006290",
+   "sizes": [
+    "ONE SIZE"
+   ],
+   "code": "361292"
+  },
+  {
+   "brand": "UNIQLO",
+   "name": "平腳內褲 [低腰] 479502 / 474214 / 479036 / 479630 / 486878 /",
+   "price": 49,
+   "originalPrice": null,
+   "category": "內衣．襪子",
+   "image": "https://www.uniqlo.com.hk/hmall/test/u0000000056599/main/first/561/1.jpg",
+   "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000056599",
+   "sizes": [
+    "S–3XL"
+   ],
+   "code": "482601"
+  }
+ ]
+}

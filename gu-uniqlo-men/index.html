@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-HK">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GU × UNIQLO 男裝</title>
+<meta name="description" content="GU 香港同 UNIQLO 香港男裝合併瀏覽，只顯示男裝，每日自動更新。">
+<style>
+:root{
+  --bg:#f6f6f4; --card:#fff; --ink:#191919; --muted:#6b6b6b; --line:#e5e3de;
+  --gu:#003087; --uq:#e60012; --accent:#191919; --sale:#c8001e; --chip:#efeee9;
+  --radius:14px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang HK","PingFang TC","Microsoft JhengHei",sans-serif;}
+a{color:inherit}
+header.top{background:#111;color:#fff;padding:22px 16px 18px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 14px}
+h1{margin:0;font-size:clamp(24px,5vw,38px);letter-spacing:.02em;font-weight:800}
+h1 .gu{color:#7fb0ff} h1 .uq{color:#ff6b74}
+.sub{margin:8px 0 0;color:#cfcfcf;font-size:14px;line-height:1.6}
+.stats{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.stat{background:#222;border:1px solid #333;border-radius:999px;padding:6px 12px;font-size:13px;color:#eee}
+.stat b{color:#fff}
+.controls{position:sticky;top:0;z-index:20;background:rgba(246,246,244,.96);backdrop-filter:blur(6px);
+  border-bottom:1px solid var(--line);padding:10px 0}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:6px 0}
+.chip{appearance:none;border:1px solid var(--line);background:var(--chip);color:var(--ink);
+  border-radius:999px;padding:8px 14px;font-size:14px;cursor:pointer;min-height:38px}
+.chip[aria-pressed="true"]{background:var(--accent);color:#fff;border-color:var(--accent)}
+.chip:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid #4d90fe;outline-offset:2px}
+.search{flex:1 1 180px;min-width:150px}
+.search input{width:100%;padding:10px 14px;border:1px solid var(--line);border-radius:999px;font-size:15px;background:#fff;color:var(--ink)}
+select{padding:9px 10px;border:1px solid var(--line);border-radius:999px;background:#fff;font-size:14px;color:var(--ink);min-height:38px}
+.toggle{display:inline-flex;align-items:center;gap:7px;font-size:14px;cursor:pointer;padding:8px 4px}
+.toggle input{width:18px;height:18px;accent-color:var(--sale)}
+.countline{color:var(--muted);font-size:13px;margin:14px 2px 10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(158px,1fr));gap:14px;padding-bottom:8px}
+@media(min-width:720px){.grid{grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:18px}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .15s ease,box-shadow .15s ease}
+.card:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(0,0,0,.08)}
+.thumb{position:relative;aspect-ratio:3/4;background:#eceae5;display:block}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.thumb .noimg{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:13px}
+.badge{position:absolute;top:8px;left:8px;color:#fff;font-size:11px;font-weight:800;letter-spacing:.06em;
+  padding:4px 8px;border-radius:6px}
+.badge.GU{background:var(--gu)} .badge.UNIQLO{background:var(--uq)}
+.salebadge{position:absolute;top:8px;right:8px;background:var(--sale);color:#fff;font-size:11px;font-weight:700;
+  padding:4px 8px;border-radius:6px}
+.fav{position:absolute;bottom:8px;right:8px;width:38px;height:38px;border-radius:50%;border:1px solid var(--line);
+  background:rgba(255,255,255,.94);cursor:pointer;font-size:18px;line-height:1;color:#999;padding:0}
+.fav[aria-pressed="true"]{color:var(--sale)}
+.body{padding:11px 12px 13px;display:flex;flex-direction:column;gap:5px;flex:1}
+.cat{font-size:12px;color:var(--muted)}
+.name{font-size:14px;font-weight:600;line-height:1.45;text-decoration:none;
+  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.name:hover{text-decoration:underline}
+.sizes{font-size:12px;color:var(--muted);line-height:1.5}
+.price{margin-top:auto;padding-top:4px;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.now{font-size:17px;font-weight:800}
+.now.sale{color:var(--sale)}
+.was{font-size:13px;color:var(--muted);text-decoration:line-through}
+.off{font-size:12px;color:var(--sale);font-weight:700}
+.morewrap{text-align:center;padding:20px 0 30px}
+.more{appearance:none;border:1px solid var(--ink);background:var(--ink);color:#fff;border-radius:999px;
+  padding:12px 26px;font-size:15px;cursor:pointer;min-height:46px}
+.more[hidden]{display:none}
+.empty,.error,.loading{text-align:center;color:var(--muted);padding:48px 16px;font-size:15px;line-height:1.7}
+footer{border-top:1px solid var(--line);margin-top:10px;padding:22px 0 34px;color:var(--muted);font-size:13px;line-height:1.8}
+footer a{color:var(--ink)}
+.footlinks{display:flex;gap:18px;flex-wrap:wrap;margin-bottom:8px}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <h1><span class="gu">GU</span> × <span class="uq">UNIQLO</span> 男裝</h1>
+    <p class="sub">GU 香港同 UNIQLO 香港嘅男裝放埋一齊睇，只顯示男裝。撳商品會去返官方產品頁落單。</p>
+    <div class="stats" id="stats" aria-live="polite"></div>
+  </div>
+</header>
+
+<div class="controls">
+  <div class="wrap">
+    <div class="row" id="brandRow" role="group" aria-label="品牌篩選">
+      <button type="button" class="chip" data-brand="ALL" aria-pressed="true">全部</button>
+      <button type="button" class="chip" data-brand="GU" aria-pressed="false">GU</button>
+      <button type="button" class="chip" data-brand="UNIQLO" aria-pressed="false">UNIQLO</button>
+      <button type="button" class="chip" data-brand="FAV" aria-pressed="false">♥ 收藏</button>
+      <label class="search"><input id="search" type="search" placeholder="搜尋商品名稱…" aria-label="搜尋商品名稱"></label>
+    </div>
+    <div class="row" id="catRow" role="group" aria-label="分類篩選"></div>
+    <div class="row">
+      <label class="toggle"><input type="checkbox" id="saleOnly"> 只睇減價</label>
+      <label>排序
+        <select id="sort" aria-label="排序">
+          <option value="default">預設</option>
+          <option value="priceAsc">價錢：低至高</option>
+          <option value="priceDesc">價錢：高至低</option>
+          <option value="discount">折扣：高至低</option>
+        </select>
+      </label>
+    </div>
+  </div>
+</div>
+
+<main class="wrap">
+  <p class="countline" id="countline"></p>
+  <div class="grid" id="grid"></div>
+  <div class="loading" id="status">載入商品中…</div>
+  <div class="morewrap"><button type="button" class="more" id="moreBtn" hidden>顯示更多</button></div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footlinks">
+      <a href="https://www.gu-global.com/hk/zh_HK/men.html" target="_blank" rel="noopener">GU 香港男裝官方目錄 ↗</a>
+      <a href="https://www.uniqlo.com.hk/zh_HK/men.html" target="_blank" rel="noopener">UNIQLO 香港男裝官方目錄 ↗</a>
+    </div>
+    <p>商品資料每日自動由 GU 香港同 UNIQLO 香港官方網店更新。價錢、尺碼同庫存以官方網站為準，落單前請喺官方產品頁再確認。本站並非 GU 或 UNIQLO 官方網站。</p>
+  </div>
+</footer>
+
+<script>
+"use strict";
+var PAGE_SIZE = 60;
+var state = { brand: "ALL", category: "ALL", query: "", saleOnly: false, sort: "default", shown: PAGE_SIZE };
+var allProducts = [];
+var favorites = loadFavorites();
+
+function loadFavorites() {
+  try {
+    var raw = localStorage.getItem("gu-uniqlo-men-favorites");
+    var arr = raw ? JSON.parse(raw) : [];
+    return new Set(Array.isArray(arr) ? arr : []);
+  } catch (e) { return new Set(); }
+}
+function saveFavorites() {
+  try { localStorage.setItem("gu-uniqlo-men-favorites", JSON.stringify(Array.from(favorites))); } catch (e) {}
+}
+function favKey(p) { return p.brand + "|" + (p.code || p.url); }
+function fmtPrice(n) {
+  var v = Number(n);
+  return "HK$" + (Number.isInteger(v) ? String(v) : v.toFixed(2));
+}
+function discountPct(p) {
+  if (!p.originalPrice || !(p.originalPrice > p.price)) return 0;
+  return Math.round((1 - p.price / p.originalPrice) * 100);
+}
+function el(tag, className, text) {
+  var node = document.createElement(tag);
+  if (className) node.className = className;
+  if (text != null) node.textContent = text;
+  return node;
+}
+
+function filtered() {
+  var q = state.query.trim().toLowerCase();
+  var list = allProducts.filter(function (p) {
+    if (state.brand === "FAV") { if (!favorites.has(favKey(p))) return false; }
+    else if (state.brand !== "ALL" && p.brand !== state.brand) return false;
+    if (state.category !== "ALL" && p.category !== state.category) return false;
+    if (state.saleOnly && !discountPct(p)) return false;
+    if (q && (p.name + " " + p.brand + " " + p.category).toLowerCase().indexOf(q) === -1) return false;
+    return true;
+  });
+  if (state.sort === "priceAsc") list.sort(function (a, b) { return a.price - b.price; });
+  else if (state.sort === "priceDesc") list.sort(function (a, b) { return b.price - a.price; });
+  else if (state.sort === "discount") list.sort(function (a, b) { return discountPct(b) - discountPct(a); });
+  return list;
+}
+
+function card(p) {
+  var article = el("article", "card");
+  var thumb = el("a", "thumb");
+  thumb.href = p.url; thumb.target = "_blank"; thumb.rel = "noopener";
+  thumb.setAttribute("aria-label", p.brand + " " + p.name);
+  if (p.image) {
+    var img = document.createElement("img");
+    img.src = p.image; img.alt = p.name; img.loading = "lazy"; img.decoding = "async";
+    img.onerror = function () {
+      img.remove();
+      thumb.appendChild(el("span", "noimg", "圖片未能載入"));
+    };
+    thumb.appendChild(img);
+  } else {
+    thumb.appendChild(el("span", "noimg", "冇圖片"));
+  }
+  thumb.appendChild(el("span", "badge " + p.brand, p.brand));
+  var pct = discountPct(p);
+  if (pct) thumb.appendChild(el("span", "salebadge", "減價"));
+  var fav = el("button", "fav", favorites.has(favKey(p)) ? "♥" : "♡");
+  fav.type = "button";
+  fav.setAttribute("aria-pressed", favorites.has(favKey(p)) ? "true" : "false");
+  fav.setAttribute("aria-label", "收藏 " + p.name);
+  fav.addEventListener("click", function (ev) {
+    ev.preventDefault(); ev.stopPropagation();
+    var key = favKey(p);
+    if (favorites.has(key)) favorites.delete(key); else favorites.add(key);
+    saveFavorites();
+    if (state.brand === "FAV") render();
+    else {
+      fav.textContent = favorites.has(key) ? "♥" : "♡";
+      fav.setAttribute("aria-pressed", favorites.has(key) ? "true" : "false");
+    }
+  });
+  thumb.appendChild(fav);
+  article.appendChild(thumb);
+
+  var body = el("div", "body");
+  body.appendChild(el("div", "cat", p.category || ""));
+  var name = el("a", "name", p.name);
+  name.href = p.url; name.target = "_blank"; name.rel = "noopener";
+  body.appendChild(name);
+  if (p.sizes && p.sizes.length) body.appendChild(el("div", "sizes", "尺碼：" + p.sizes.join(" / ")));
+  var price = el("div", "price");
+  price.appendChild(el("span", "now" + (pct ? " sale" : ""), fmtPrice(p.price)));
+  if (pct) {
+    price.appendChild(el("span", "was", fmtPrice(p.originalPrice)));
+    price.appendChild(el("span", "off", "-" + pct + "%"));
+  }
+  body.appendChild(price);
+  article.appendChild(body);
+  return article;
+}
+
+function render() {
+  var list = filtered();
+  var grid = document.getElementById("grid");
+  var status = document.getElementById("status");
+  var moreBtn = document.getElementById("moreBtn");
+  document.getElementById("countline").textContent =
+    "顯示緊 " + Math.min(state.shown, list.length) + " / " + list.length + " 件商品";
+  grid.textContent = "";
+  var frag = document.createDocumentFragment();
+  list.slice(0, state.shown).forEach(function (p) { frag.appendChild(card(p)); });
+  grid.appendChild(frag);
+  if (!list.length) {
+    status.className = "empty";
+    status.textContent = state.brand === "FAV"
+      ? "未有收藏商品。撳商品圖片右下角嘅心心就可以收藏。"
+      : "搵唔到符合條件嘅商品，試下放寬篩選。";
+    status.hidden = false;
+  } else {
+    status.hidden = true;
+  }
+  var remaining = list.length - state.shown;
+  moreBtn.hidden = remaining <= 0;
+  if (remaining > 0) moreBtn.textContent = "顯示更多（仲有 " + remaining + " 件）";
+}
+
+function resetAndRender() { state.shown = PAGE_SIZE; render(); }
+
+function buildCategoryChips(categories) {
+  var row = document.getElementById("catRow");
+  row.textContent = "";
+  ["ALL"].concat(categories).forEach(function (cat) {
+    var btn = el("button", "chip", cat === "ALL" ? "全部分類" : cat);
+    btn.type = "button";
+    btn.setAttribute("aria-pressed", state.category === cat ? "true" : "false");
+    btn.addEventListener("click", function () {
+      state.category = cat;
+      Array.prototype.forEach.call(row.children, function (c) { c.setAttribute("aria-pressed", "false"); });
+      btn.setAttribute("aria-pressed", "true");
+      resetAndRender();
+    });
+    row.appendChild(btn);
+  });
+}
+
+function statChip(label, value) {
+  var s = el("span", "stat");
+  s.appendChild(document.createTextNode(label + " "));
+  s.appendChild(el("b", "", value));
+  return s;
+}
+
+document.getElementById("brandRow").addEventListener("click", function (ev) {
+  var btn = ev.target.closest("button[data-brand]");
+  if (!btn) return;
+  state.brand = btn.getAttribute("data-brand");
+  Array.prototype.forEach.call(this.querySelectorAll("button[data-brand]"), function (b) {
+    b.setAttribute("aria-pressed", b === btn ? "true" : "false");
+  });
+  resetAndRender();
+});
+document.getElementById("search").addEventListener("input", function () {
+  state.query = this.value; resetAndRender();
+});
+document.getElementById("saleOnly").addEventListener("change", function () {
+  state.saleOnly = this.checked; resetAndRender();
+});
+document.getElementById("sort").addEventListener("change", function () {
+  state.sort = this.value; resetAndRender();
+});
+document.getElementById("moreBtn").addEventListener("click", function () {
+  state.shown += PAGE_SIZE; render();
+});
+
+fetch("data/products.json", { cache: "no-cache" })
+  .then(function (r) {
+    if (!r.ok) throw new Error("HTTP " + r.status);
+    return r.json();
+  })
+  .then(function (data) {
+    allProducts = Array.isArray(data.products) ? data.products : [];
+    var counts = data.counts || {};
+    var stats = document.getElementById("stats");
+    stats.textContent = "";
+    stats.appendChild(statChip("全部", String(allProducts.length) + " 件"));
+    stats.appendChild(statChip("GU", String(counts.GU != null ? counts.GU : allProducts.filter(function(p){return p.brand==="GU";}).length) + " 件"));
+    stats.appendChild(statChip("UNIQLO", String(counts.UNIQLO != null ? counts.UNIQLO : allProducts.filter(function(p){return p.brand==="UNIQLO";}).length) + " 件"));
+    if (data.updatedAt) {
+      var d = new Date(data.updatedAt);
+      if (!isNaN(d)) stats.appendChild(statChip("最後更新", d.toLocaleDateString("zh-Hant-HK", { year: "numeric", month: "long", day: "numeric" })));
+    }
+    var cats = [];
+    allProducts.forEach(function (p) { if (p.category && cats.indexOf(p.category) === -1) cats.push(p.category); });
+    buildCategoryChips(cats);
+    render();
+  })
+  .catch(function () {
+    var status = document.getElementById("status");
+    status.className = "error";
+    status.textContent = "商品資料載入失敗，請稍後重新整理頁面。";
+  });
+</script>
+</body>
+</html>
