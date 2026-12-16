@@ -315,7 +315,7 @@ fetch("data/products.json", { cache: "no-cache" })
     stats.appendChild(statChip("UNIQLO", String(counts.UNIQLO != null ? counts.UNIQLO : allProducts.filter(function(p){return p.brand==="UNIQLO";}).length) + " 件"));
     if (data.updatedAt) {
       var d = new Date(data.updatedAt);
-      if (!isNaN(d)) stats.appendChild(statChip("最後更新", d.toLocaleDateString("zh-Hant-HK", { year: "numeric", month: "long", day: "numeric" })));
+      if (!isNaN(d)) stats.appendChild(statChip("最後更新", d.toLocaleString("zh-Hant-HK", { timeZone: "Asia/Hong_Kong", year: "numeric", month: "long", day: "numeric", hour: "numeric", minute: "2-digit", hour12: true })));
     }
     var cats = [];
     allProducts.forEach(function (p) { if (p.category && cats.indexOf(p.category) === -1) cats.push(p.category); });
