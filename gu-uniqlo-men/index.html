@@ -302,21 +302,20 @@ document.getElementById("moreBtn").addEventListener("click", function () {
   state.shown += PAGE_SIZE; render();
 });
 
-// 收起篩選列：向下滑時收起，向上滑或返到頂時再顯示，騰出空間睇商品。
+// 收起篩選列：捲過頁頂標題之後一直收起（向上滑都唔顯示），
+// 滑返最頂（標題重新出現）先再顯示，騰出空間睇商品。
 (function () {
   var controls = document.getElementById("controls");
-  var lastY = window.scrollY || 0;
+  var header = document.querySelector("header.top");
   var ticking = false;
   function onScroll() {
     var y = window.scrollY || 0;
-    if (y < 140 || controls.contains(document.activeElement)) {
+    var threshold = header ? header.offsetHeight : 140;
+    if (y < threshold || controls.contains(document.activeElement)) {
       controls.classList.remove("collapsed");
-    } else if (y > lastY + 8) {
+    } else {
       controls.classList.add("collapsed");
-    } else if (y < lastY - 8) {
-      controls.classList.remove("collapsed");
     }
-    lastY = y;
     ticking = false;
   }
   window.addEventListener("scroll", function () {
