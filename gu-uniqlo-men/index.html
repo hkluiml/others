@@ -25,7 +25,9 @@ h1 .gu{color:#7fb0ff} h1 .uq{color:#ff6b74}
 .stat{background:#222;border:1px solid #333;border-radius:999px;padding:6px 12px;font-size:13px;color:#eee}
 .stat b{color:#fff}
 .controls{position:sticky;top:0;z-index:20;background:rgba(246,246,244,.96);backdrop-filter:blur(6px);
-  border-bottom:1px solid var(--line);padding:10px 0}
+  border-bottom:1px solid var(--line);padding:10px 0;
+  transition:transform .28s ease,visibility .28s;will-change:transform}
+.controls.collapsed{transform:translateY(-110%);visibility:hidden;pointer-events:none}
 .row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:6px 0}
 .chip{appearance:none;border:1px solid var(--line);background:var(--chip);color:var(--ink);
   border-radius:999px;padding:8px 14px;font-size:14px;cursor:pointer;min-height:38px}
@@ -83,7 +85,7 @@ footer a{color:var(--ink)}
   </div>
 </header>
 
-<div class="controls">
+<div class="controls" id="controls">
   <div class="wrap">
     <div class="row" id="brandRow" role="group" aria-label="品牌篩選">
       <button type="button" class="chip" data-brand="ALL" aria-pressed="true">全部</button>
@@ -97,8 +99,8 @@ footer a{color:var(--ink)}
       <label class="toggle"><input type="checkbox" id="saleOnly"> 只睇減價</label>
       <label>排序
         <select id="sort" aria-label="排序">
+          <option value="priceAsc" selected>價錢：低至高</option>
           <option value="default">預設</option>
-          <option value="priceAsc">價錢：低至高</option>
           <option value="priceDesc">價錢：高至低</option>
           <option value="discount">折扣：高至低</option>
         </select>
@@ -127,7 +129,7 @@ footer a{color:var(--ink)}
 <script>
 "use strict";
 var PAGE_SIZE = 60;
-var state = { brand: "ALL", category: "ALL", query: "", saleOnly: false, sort: "default", shown: PAGE_SIZE };
+var state = { brand: "ALL", category: "ALL", query: "", saleOnly: false, sort: "priceAsc", shown: PAGE_SIZE };
 var allProducts = [];
 var favorites = loadFavorites();
 
@@ -299,6 +301,28 @@ document.getElementById("sort").addEventListener("change", function () {
 document.getElementById("moreBtn").addEventListener("click", function () {
   state.shown += PAGE_SIZE; render();
 });
+
+// 收起篩選列：向下滑時收起，向上滑或返到頂時再顯示，騰出空間睇商品。
+(function () {
+  var controls = document.getElementById("controls");
+  var lastY = window.scrollY || 0;
+  var ticking = false;
+  function onScroll() {
+    var y = window.scrollY || 0;
+    if (y < 140 || controls.contains(document.activeElement)) {
+      controls.classList.remove("collapsed");
+    } else if (y > lastY + 8) {
+      controls.classList.add("collapsed");
+    } else if (y < lastY - 8) {
+      controls.classList.remove("collapsed");
+    }
+    lastY = y;
+    ticking = false;
+  }
+  window.addEventListener("scroll", function () {
+    if (!ticking) { ticking = true; window.requestAnimationFrame(onScroll); }
+  }, { passive: true });
+})();
 
 fetch("data/products.json", { cache: "no-cache" })
   .then(function (r) {
