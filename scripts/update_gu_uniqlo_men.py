@@ -35,8 +35,8 @@ USER_AGENT = (
     "AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Safari/605.1.15"
 )
 
-PAGE_SIZE = 72          # products requested per category (first page, overall rank)
-MAX_PER_BRAND = 140     # catalog target is about 110-140 per brand
+PAGE_SIZE = 72          # products requested per page; all pages are fetched
+MAX_PAGES = 40          # safety cap per category (40 x 72 = 2880 products)
 MIN_TOTAL = 80
 MIN_PER_BRAND = 30
 REQUEST_TIMEOUT = 30
@@ -50,6 +50,7 @@ BRANDS = [
         "site_base": "https://www.gu-global.com/hk/zh_HK",
         "image_base": "https://www.gu-global.com/hk",
         "catalog_url": "https://www.gu-global.com/hk/zh_HK/men.html",
+        "all_category": "men-all",
         "categories": [
             ("men-outer", "外套"),
             ("men-tshirtsweat", "上衣"),
@@ -69,6 +70,7 @@ BRANDS = [
         "site_base": "https://www.uniqlo.com.hk/zh_HK",
         "image_base": "https://www.uniqlo.com.hk",
         "catalog_url": "https://www.uniqlo.com.hk/zh_HK/men.html",
+        "all_category": "all-men",
         "categories": [
             ("all-men-outerwear", "外套"),
             ("all-men-tops-tshirts", "上衣"),
@@ -86,10 +88,10 @@ BRANDS = [
 ]
 
 
-def fetch_category(brand_cfg, category_code):
-    """POST one category search; return the raw product list (may raise)."""
+def fetch_category(brand_cfg, category_code, page=1):
+    """POST one category search page; return (raw product list, total)."""
     payload = {
-        "pageInfo": {"page": 1, "pageSize": PAGE_SIZE},
+        "pageInfo": {"page": page, "pageSize": PAGE_SIZE},
         "belongTo": "pc",
         "rank": "overall",
         "priceRange": {"low": 0, "high": 0},
@@ -121,12 +123,27 @@ def fetch_category(brand_cfg, category_code):
                 data = json.load(resp)
             if not data.get("success") or not data.get("resp"):
                 raise ValueError(f"unexpected API response: {str(data)[:200]}")
-            return data["resp"][0].get("productList") or []
+            resp = data["resp"][0]
+            return resp.get("productList") or [], resp.get("productSum") or 0
         except (urllib.error.URLError, TimeoutError, ValueError, json.JSONDecodeError) as exc:
             last_error = exc
             if attempt < RETRIES:
                 time.sleep(2 * attempt)
     raise RuntimeError(f"{brand_cfg['brand']} {category_code}: {last_error}")
+
+
+def fetch_category_all(brand_cfg, category_code):
+    """Fetch every page of a category so no products are left behind."""
+    items = []
+    page = 1
+    while page <= MAX_PAGES:
+        page_items, total = fetch_category(brand_cfg, category_code, page)
+        items.extend(page_items)
+        if not page_items or len(items) >= total:
+            break
+        page += 1
+        time.sleep(PAUSE_SECONDS)
+    return items
 
 
 def is_mens(item):
@@ -158,8 +175,11 @@ def reclassify(name, category_label):
         return "鞋款"
     # Word boundaries so BAGGY jeans don't match "bag"; 帽子/ending 帽 so
     # 連帽 (hooded) jackets and hoodies don't match "hat".
-    if re.search(r"\b(bag|backpack|pouch|cap|beanie|belt|gloves|scarf)\b", lower) or any(
-        k in name for k in ("袋", "背包", "帽子", "腰帶", "手套", "圍巾")
+    if re.search(
+        r"\b(bag|backpack|pouch|cap|beanie|belt|gloves|scarf|necklace|bracelet)\b",
+        lower,
+    ) or any(
+        k in name for k in ("袋", "背包", "帽子", "腰帶", "手套", "圍巾", "項鍊", "手鏈")
     ) or name.rstrip().endswith("帽"):
         return "配飾"
     if any(
@@ -167,6 +187,21 @@ def reclassify(name, category_label):
         for k in ("pants", "shorts", "jeans", "trousers", "joggers", "leggings", "slacks")
     ) or "褲" in name:
         return "褲裝"
+    if category_label == "其他":
+        # Items only found via the all-men category: guess from the name.
+        if any(k in lower for k in ("jacket", "coat", "parka", "blouson", "vest")) or any(
+            k in name for k in ("外套", "大衣", "背心")
+        ):
+            return "外套"
+        if any(k in lower for k in ("knit", "cardigan", "sweater")) or any(
+            k in name for k in ("針織", "冷衫")
+        ):
+            return "針織"
+        if any(
+            k in lower
+            for k in ("t-shirt", "tee", "shirt", "polo", "sweat", "hoodie", "tank")
+        ) or any(k in name for k in ("上衣", "恤衫", "衛衣", "恤")):
+            return "上衣"
     return category_label
 
 
@@ -215,12 +250,16 @@ def normalize(brand_cfg, category_label, item):
 
 
 def fetch_brand(brand_cfg):
-    """Fetch all configured categories; round-robin select up to the cap."""
+    """Fetch every product: all pages of each category, plus the parent
+    all-men category to catch anything the subcategories miss."""
     per_category = []
     seen = set()
-    for category_code, label in brand_cfg["categories"]:
+    category_list = list(brand_cfg["categories"]) + [
+        (brand_cfg["all_category"], "其他")
+    ]
+    for category_code, label in category_list:
         try:
-            raw_items = fetch_category(brand_cfg, category_code)
+            raw_items = fetch_category_all(brand_cfg, category_code)
         except RuntimeError as exc:
             print(f"WARNING: {exc}", file=sys.stderr)
             raw_items = []
@@ -238,18 +277,17 @@ def fetch_brand(brand_cfg):
         per_category.append(products)
         time.sleep(PAUSE_SECONDS)
 
-    # Round-robin across categories so the capped catalog stays diverse
-    # instead of being dominated by the first categories fetched.
+    # Round-robin across categories so the catalog stays diverse instead
+    # of being dominated by the first categories fetched. No cap: every
+    # fetched product is included.
     selected = []
     index = 0
-    while len(selected) < MAX_PER_BRAND:
+    while True:
         progressed = False
         for products in per_category:
             if index < len(products):
                 selected.append(products[index])
                 progressed = True
-                if len(selected) >= MAX_PER_BRAND:
-                    break
         if not progressed:
             break
         index += 1
