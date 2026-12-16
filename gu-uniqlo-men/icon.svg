@@ -1,8 +1,26 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-  <rect width="512" height="512" rx="96" fill="#111111"/>
-  <path d="M0 96 A96 96 0 0 1 96 0 L256 0 L256 512 L96 512 A96 96 0 0 1 0 416 Z" fill="#003087"/>
-  <path d="M256 0 L416 0 A96 96 0 0 1 512 96 L512 416 A96 96 0 0 1 416 512 L256 512 Z" fill="#e60012"/>
-  <path d="M196 118 L118 158 L82 252 L152 278 L152 408 L360 408 L360 278 L430 252 L394 158 L316 118 C300 146 282 160 256 160 C230 160 212 146 196 118 Z" fill="#ffffff"/>
-  <text x="256" y="318" font-family="'PingFang HK','PingFang TC','Microsoft JhengHei',sans-serif" font-size="96" font-weight="900" fill="#111111" text-anchor="middle">男裝</text>
-  <text x="256" y="380" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="800" fill="#111111" text-anchor="middle">GU × UNIQLO</text>
+  <rect width="256" height="512" fill="#0048a0"/>
+  <rect x="256" width="256" height="512" fill="#e60012"/>
+  <g fill="#ffd640">
+    <path d="M78 66 L86 84 L104 92 L86 100 L78 118 L70 100 L52 92 L70 84 Z"/>
+    <path d="M438 64 L444 78 L458 84 L444 90 L438 104 L432 90 L418 84 L432 78 Z"/>
+    <path d="M452 314 L457 325 L468 330 L457 335 L452 346 L447 335 L436 330 L447 325 Z"/>
+    <path d="M62 329 L67 339 L77 344 L67 349 L62 359 L57 349 L47 344 L57 339 Z"/>
+  </g>
+  <path d="M198 112 L132 140 L76 232 L148 262 L148 392 L364 392 L364 262 L436 232 L380 140 L314 112 C302 138 282 154 256 156 C230 154 210 138 198 112 Z" fill="#ffffff" stroke="#232323" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M206 122 C220 146 236 154 256 154 C276 154 292 146 306 122" fill="none" stroke="#232323" stroke-width="9" stroke-linecap="round"/>
+  <path d="M222 138 C234 152 244 156 256 156 C268 156 278 152 290 138" fill="none" stroke="#ff8a80" stroke-width="7" stroke-linecap="round"/>
+  <path d="M96 214 L158 240" stroke="#0048a0" stroke-width="9" stroke-linecap="round"/>
+  <path d="M416 214 L354 240" stroke="#e60012" stroke-width="9" stroke-linecap="round"/>
+  <path d="M160 372 L352 372" stroke="#ffcdd2" stroke-width="8" stroke-linecap="round"/>
+  <ellipse cx="222" cy="252" rx="11" ry="14" fill="#232323"/>
+  <ellipse cx="290" cy="252" rx="11" ry="14" fill="#232323"/>
+  <circle cx="222" cy="248" r="4" fill="#ffffff"/>
+  <circle cx="290" cy="248" r="4" fill="#ffffff"/>
+  <path d="M236 266 C244 280 268 280 276 266" fill="none" stroke="#232323" stroke-width="8" stroke-linecap="round"/>
+  <ellipse cx="192" cy="285" rx="24" ry="13" fill="#ffaab4"/>
+  <ellipse cx="320" cy="285" rx="24" ry="13" fill="#ffaab4"/>
+  <path d="M256 354 C246 340 236 334 236 324 C236 316 242 312 248 312 C252 312 255 315 256 318 C257 315 260 312 264 312 C270 312 276 316 276 324 C276 334 266 340 256 354 Z" fill="#ff5a6e"/>
+  <rect x="126" y="424" width="260" height="54" rx="27" fill="#111111"/>
+  <text x="256" y="461" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="800" fill="#ffffff" text-anchor="middle">GU × UNIQLO</text>
 </svg>
