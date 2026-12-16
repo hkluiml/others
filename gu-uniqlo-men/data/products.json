@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T07:24:05+08:00",
+ "updatedAt": "2026-12-17T07:33:54+08:00",
  "counts": {
   "GU": 140,
   "UNIQLO": 140
@@ -320,7 +320,7 @@
    "name": "彈性輕便短褲 (褲內襠長 19-22.5cm) 476081 / 464822 /",
    "price": 149,
    "originalPrice": null,
-   "category": "居家服",
+   "category": "褲裝",
    "image": "https://www.uniqlo.com.hk/hmall/test/u0000000055269/main/first/561/1.jpg",
    "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000055269",
    "sizes": [
@@ -450,7 +450,7 @@
    "name": "搖粒絨束腳褲 (褲內襠長 68-74cm)",
    "price": 99,
    "originalPrice": 199,
-   "category": "上衣",
+   "category": "褲裝",
    "image": "https://www.uniqlo.com.hk/hmall/test/u0000000056948/main/first/561/1.jpg",
    "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000056948",
    "sizes": [
@@ -606,7 +606,7 @@
    "name": "麻質混紡輕便短褲 (褲內襠長 16.5-20cm)",
    "price": 149,
    "originalPrice": null,
-   "category": "居家服",
+   "category": "褲裝",
    "image": "https://www.uniqlo.com.hk/hmall/test/u0000000055553/main/first/561/1.jpg",
    "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000055553",
    "sizes": [
@@ -645,7 +645,7 @@
    "name": "Sweat Relaxed Knee Length Shorts",
    "price": 39,
    "originalPrice": 79,
-   "category": "上衣",
+   "category": "褲裝",
    "image": "https://www.gu-global.com/hk/hmall/test/u0000000005834/main/first/561/1.jpg",
    "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000005834",
    "sizes": [
@@ -866,7 +866,7 @@
    "name": "彈性輕便短褲 (褲內襠長 19-22.5cm)",
    "price": 149,
    "originalPrice": null,
-   "category": "居家服",
+   "category": "褲裝",
    "image": "https://www.uniqlo.com.hk/hmall/test/u0000000055471/main/first/561/1.jpg",
    "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000055471",
    "sizes": [
@@ -905,7 +905,7 @@
    "name": "Sweat Relaxed Knee Length Shorts/Lined",
    "price": 39,
    "originalPrice": 79,
-   "category": "上衣",
+   "category": "褲裝",
    "image": "https://www.gu-global.com/hk/hmall/test/u0000000006103/main/first/561/1.jpg",
    "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000006103",
    "sizes": [
@@ -1100,7 +1100,7 @@
    "name": "彈性輕便短褲 (褲內襠長 19-22.5cm) 476081 / 464822 /",
    "price": 59,
    "originalPrice": 149,
-   "category": "居家服",
+   "category": "褲裝",
    "image": "https://www.uniqlo.com.hk/hmall/test/u0000000056868/main/first/561/1.jpg",
    "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000056868",
    "sizes": [
@@ -1126,7 +1126,7 @@
    "name": "收納袋",
    "price": 29,
    "originalPrice": null,
-   "category": "外套",
+   "category": "配飾",
    "image": "https://www.uniqlo.com.hk/hmall/test/u0000000056610/main/first/561/1.jpg",
    "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000056610",
    "sizes": [
@@ -1165,7 +1165,7 @@
    "name": "Heavy Weight Sweat Jogger Pants/ST",
    "price": 129,
    "originalPrice": 199,
-   "category": "上衣",
+   "category": "褲裝",
    "image": "https://www.gu-global.com/hk/hmall/test/u0000000006774/main/first/561/1.jpg",
    "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000006774",
    "sizes": [
@@ -1334,7 +1334,7 @@
    "name": "麻質混紡輕便短褲 (褲內襠長 16.5-20cm)",
    "price": 59,
    "originalPrice": 149,
-   "category": "居家服",
+   "category": "褲裝",
    "image": "https://www.uniqlo.com.hk/hmall/test/u0000000057030/main/first/561/1.jpg",
    "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000057030",
    "sizes": [
@@ -1425,7 +1425,7 @@
    "name": "Heavy Weight Sweat Jogger Pants/ST 較長版",
    "price": 129,
    "originalPrice": 199,
-   "category": "上衣",
+   "category": "褲裝",
    "image": "https://www.gu-global.com/hk/hmall/test/u0000000006768/main/first/561/1.jpg",
    "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000006768",
    "sizes": [
@@ -1568,7 +1568,7 @@
    "name": "麻質混紡輕便短褲 (褲內襠長 16.5-20cm)",
    "price": 59,
    "originalPrice": 149,
-   "category": "居家服",
+   "category": "褲裝",
    "image": "https://www.uniqlo.com.hk/hmall/test/u0000000056688/main/first/561/1.jpg",
    "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000056688",
    "sizes": [
@@ -1685,7 +1685,7 @@
    "name": "Smooth Sweat 3D Barrel Pants/MN 較長版",
    "price": 199,
    "originalPrice": null,
-   "category": "上衣",
+   "category": "褲裝",
    "image": "https://www.gu-global.com/hk/hmall/test/u0000000006345/main/first/561/1.jpg",
    "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000006345",
    "sizes": [
@@ -1802,7 +1802,7 @@
    "name": "彈性輕便短褲 (褲內襠長 19-22.5cm) 467223 / 474123 /",
    "price": 149,
    "originalPrice": null,
-   "category": "居家服",
+   "category": "褲裝",
    "image": "https://www.uniqlo.com.hk/hmall/test/u0000000055473/main/first/561/1.jpg",
    "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000055473",
    "sizes": [
@@ -1945,7 +1945,7 @@
    "name": "Smooth Sweat 3D Barrel Pants/MN",
    "price": 199,
    "originalPrice": null,
-   "category": "上衣",
+   "category": "褲裝",
    "image": "https://www.gu-global.com/hk/hmall/test/u0000000007221/main/first/561/1.jpg",
    "url": "https://www.gu-global.com/hk/zh_HK/product-detail.html?productCode=u0000000007221",
    "sizes": [
@@ -2946,7 +2946,7 @@
    "name": "寬鬆休閒長褲 (褲內襠長 66-72cm)  479854 / 482314 / 486303 /",
    "price": 199,
    "originalPrice": null,
-   "category": "上衣",
+   "category": "褲裝",
    "image": "https://www.uniqlo.com.hk/hmall/test/u0000000057231/main/first/561/1.jpg",
    "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000057231",
    "sizes": [
@@ -3154,7 +3154,7 @@
    "name": "寬鬆休閒長褲 (較長款式) (褲內襠長 70-76cm) 489418 /",
    "price": 199,
    "originalPrice": null,
-   "category": "上衣",
+   "category": "褲裝",
    "image": "https://www.uniqlo.com.hk/hmall/test/u0000000057497/main/first/561/1.jpg",
    "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000057497",
    "sizes": [
@@ -3362,7 +3362,7 @@
    "name": "保暖厚休閒長褲 (褲內襠長 70-76cm)",
    "price": 149,
    "originalPrice": 199,
-   "category": "上衣",
+   "category": "褲裝",
    "image": "https://www.uniqlo.com.hk/hmall/test/u0000000056835/main/first/561/1.jpg",
    "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000056835",
    "sizes": [
@@ -3570,7 +3570,7 @@
    "name": "休閒長褲 (褲內襠長 65-71cm) 486120 /",
    "price": 149,
    "originalPrice": 199,
-   "category": "上衣",
+   "category": "褲裝",
    "image": "https://www.uniqlo.com.hk/hmall/test/u0000000057376/main/first/561/1.jpg",
    "url": "https://www.uniqlo.com.hk/zh_HK/product-detail.html?productCode=u0000000057376",
    "sizes": [

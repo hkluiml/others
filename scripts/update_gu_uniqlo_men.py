@@ -18,6 +18,7 @@ catalog. The file is written atomically (temp file + rename).
 import argparse
 import json
 import os
+import re
 import sys
 import time
 import urllib.error
@@ -138,6 +139,37 @@ def is_mens(item):
     return True  # no gender marker, but listed in a men's category
 
 
+def reclassify(name, category_label):
+    """Correct the category from the product name when the source category
+    is a broad merchandising bucket. E.g. GU's sweat category and UNIQLO's
+    fleece/sweat categories also contain sweat pants and shorts, which
+    belong in 褲裝, not 上衣. Innerwear keeps its label even though
+    平腳短褲 contains 短褲, and lounge sets stay in 居家服."""
+    lower = name.lower()
+    if any(k in lower for k in ("boxer", "briefs")) or any(
+        k in name for k in ("平腳", "內褲", "襪")
+    ):
+        return "內衣．襪子"
+    if any(k in name for k in ("居家", "睡衣")) or any(
+        k in lower for k in ("lounge set", "pajamas", "pyjamas")
+    ):
+        return "居家服"
+    if any(k in lower for k in ("shoes", "sneakers", "loafers", "boots")) or "鞋" in name:
+        return "鞋款"
+    # Word boundaries so BAGGY jeans don't match "bag"; 帽子/ending 帽 so
+    # 連帽 (hooded) jackets and hoodies don't match "hat".
+    if re.search(r"\b(bag|backpack|pouch|cap|beanie|belt|gloves|scarf)\b", lower) or any(
+        k in name for k in ("袋", "背包", "帽子", "腰帶", "手套", "圍巾")
+    ) or name.rstrip().endswith("帽"):
+        return "配飾"
+    if any(
+        k in lower
+        for k in ("pants", "shorts", "jeans", "trousers", "joggers", "leggings", "slacks")
+    ) or "褲" in name:
+        return "褲裝"
+    return category_label
+
+
 def normalize(brand_cfg, category_label, item):
     product_code = str(item.get("productCode") or "").strip()
     name = str(item.get("name") or item.get("shortName") or "").strip()
@@ -174,7 +206,7 @@ def normalize(brand_cfg, category_label, item):
         "name": name,
         "price": price,
         "originalPrice": original_price,
-        "category": category_label,
+        "category": reclassify(name, category_label),
         "image": image,
         "url": f"{brand_cfg['site_base']}/product-detail.html?productCode={product_code}",
         "sizes": sizes,
