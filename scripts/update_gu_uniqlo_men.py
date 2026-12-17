@@ -208,6 +208,19 @@ def reclassify(name, category_label):
     return category_label
 
 
+def product_tags(name, category):
+    """Extra cross-category tags. Lui likes oversize / short (boxy) fits,
+    so tops and outerwear with those cuts get their own filter chip."""
+    tags = []
+    if category in ("上衣", "外套", "針織"):
+        lower = name.lower()
+        if any(k in lower for k in ("oversized", "oversize", "boxy", "cropped")) or any(
+            k in name for k in ("短身", "短版", "寬版")
+        ):
+            tags.append("oversize-short")
+    return tags
+
+
 def normalize(brand_cfg, category_label, item):
     product_code = str(item.get("productCode") or "").strip()
     name = str(item.get("name") or item.get("shortName") or "").strip()
@@ -264,6 +277,7 @@ def normalize(brand_cfg, category_label, item):
         "price": price,
         "originalPrice": original_price,
         "category": reclassify(name, category_label),
+        "tags": product_tags(name, reclassify(name, category_label)),
         "image": image,
         "colors": colors,
         "url": f"{brand_cfg['site_base']}/product-detail.html?productCode={product_code}",

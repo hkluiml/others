@@ -175,7 +175,9 @@ function filtered() {
   var list = allProducts.filter(function (p) {
     if (state.brand === "FAV") { if (!favorites.has(favKey(p))) return false; }
     else if (state.brand !== "ALL" && p.brand !== state.brand) return false;
-    if (state.category !== "ALL" && p.category !== state.category) return false;
+    if (state.category === "oversize-short") {
+      if (!p.tags || p.tags.indexOf("oversize-short") === -1) return false;
+    } else if (state.category !== "ALL" && p.category !== state.category) return false;
     if (state.saleOnly && !discountPct(p)) return false;
     if (q && (p.name + " " + p.brand + " " + p.category).toLowerCase().indexOf(q) === -1) return false;
     return true;
@@ -285,8 +287,9 @@ function resetAndRender() { state.shown = PAGE_SIZE; render(); }
 function buildCategoryChips(categories) {
   var row = document.getElementById("catRow");
   row.textContent = "";
-  ["ALL"].concat(categories).forEach(function (cat) {
-    var btn = el("button", "chip", cat === "ALL" ? "全部分類" : cat);
+  ["ALL", "oversize-short"].concat(categories).forEach(function (cat) {
+    var label = cat === "ALL" ? "全部分類" : (cat === "oversize-short" ? "Oversize 短身" : cat);
+    var btn = el("button", "chip", label);
     btn.type = "button";
     btn.setAttribute("aria-pressed", state.category === cat ? "true" : "false");
     btn.addEventListener("click", function () {
