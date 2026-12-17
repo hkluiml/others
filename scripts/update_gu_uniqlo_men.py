@@ -16,6 +16,7 @@ catalog. The file is written atomically (temp file + rename).
 """
 
 import argparse
+import concurrent.futures
 import json
 import os
 import re
@@ -47,6 +48,7 @@ BRANDS = [
     {
         "brand": "GU",
         "api_url": "https://d.gu-global.com/hk/p/search/products/by-category",
+        "detail_base": "https://d.gu-global.com/hk",
         "site_base": "https://www.gu-global.com/hk/zh_HK",
         "image_base": "https://www.gu-global.com/hk",
         "catalog_url": "https://www.gu-global.com/hk/zh_HK/men.html",
@@ -67,6 +69,7 @@ BRANDS = [
     {
         "brand": "UNIQLO",
         "api_url": "https://d.uniqlo.com.hk/p/search/products/by-category",
+        "detail_base": "https://d.uniqlo.com.hk",
         "site_base": "https://www.uniqlo.com.hk/zh_HK",
         "image_base": "https://www.uniqlo.com.hk",
         "catalog_url": "https://www.uniqlo.com.hk/zh_HK/men.html",
@@ -252,8 +255,8 @@ def normalize(brand_cfg, category_label, item):
         url = chip if chip.startswith("http") else (
             brand_cfg["image_base"] + "/" + chip.lstrip("/")
         )
-        if url not in colors:
-            colors.append(url)
+        if url not in [c["img"] for c in colors]:
+            colors.append({"img": url, "soldOut": False})
 
     return {
         "brand": brand_cfg["brand"],
@@ -267,6 +270,69 @@ def normalize(brand_cfg, category_label, item):
         "sizes": sizes,
         "code": str(item.get("code") or product_code),
     }
+
+
+def fetch_detail_colors(brand_cfg, product):
+    """Replace listing colours with the product-detail colour list.
+
+    The category API only returns colours that still have stock, so a
+    clearance item can show 1 dot while its product page lists 3 colours
+    (2 sold out). The detail API's colorList has every colour; a colour
+    is sold out when every size's stock for it is zero. On any failure
+    the listing colours are kept unchanged.
+    """
+    product_code = product["url"].rsplit("productCode=", 1)[-1]
+    url = f"{brand_cfg['detail_base']}/p/product/detail/?productCode={product_code}"
+    request = urllib.request.Request(
+        url,
+        headers={
+            "User-Agent": USER_AGENT,
+            "Accept": "application/json",
+            "langCode": "zh_HK",
+            "Referer": product["url"],
+        },
+    )
+    try:
+        with urllib.request.urlopen(request, timeout=15) as resp:
+            data = json.load(resp)
+        detail = data["resp"][0]
+        color_list = detail["spuInfo"]["summary"]["colorList"]
+        rows = detail["spuInfo"].get("rows") or []
+        stocks = (detail.get("stockInfo") or {}).get("skuStocks") or {}
+    except Exception:
+        return product
+    if not color_list:
+        return product
+    stock_by_color = {}
+    for row in rows:
+        color_no = row.get("colorNo")
+        stock_by_color[color_no] = stock_by_color.get(color_no, 0) + (
+            stocks.get(row.get("productId")) or 0
+        )
+    colors = []
+    for entry in color_list:
+        chip = str(entry.get("chipPic") or "").strip()
+        if not chip:
+            continue
+        img = chip if chip.startswith("http") else (
+            brand_cfg["image_base"] + "/" + chip.lstrip("/")
+        )
+        # Multi-batch products repeat the same colour chip per batch code.
+        if img in [c["img"] for c in colors]:
+            continue
+        colors.append({
+            "img": img,
+            "name": str(entry.get("styleText") or "").strip(),
+            "soldOut": stock_by_color.get(entry.get("colorNo"), 0) <= 0,
+        })
+    if colors:
+        product["colors"] = colors
+    return product
+
+
+def enrich_colors(brand_cfg, products):
+    with concurrent.futures.ThreadPoolExecutor(max_workers=6) as pool:
+        return list(pool.map(lambda p: fetch_detail_colors(brand_cfg, p), products))
 
 
 def fetch_brand(brand_cfg):
@@ -311,7 +377,7 @@ def fetch_brand(brand_cfg):
         if not progressed:
             break
         index += 1
-    return selected
+    return enrich_colors(brand_cfg, selected)
 
 
 def interleave(brands_products):
