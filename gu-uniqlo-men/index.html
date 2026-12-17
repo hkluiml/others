@@ -61,8 +61,8 @@ select{padding:9px 10px;border:1px solid var(--line);border-radius:999px;backgro
 .fav[aria-pressed="true"]{color:var(--sale)}
 .body{padding:11px 12px 13px;display:flex;flex-direction:column;gap:5px;flex:1}
 .colors{display:flex;gap:5px;flex-wrap:wrap;align-items:center;min-height:18px}
-.colors img{width:18px;height:18px;border-radius:50%;object-fit:cover;border:1px solid var(--line);display:block}
-.colors .morecolors{font-size:11px;color:var(--muted)}
+.colors img{width:18px;height:18px;border-radius:50%;object-fit:cover;background:#e9e7e1;
+  border:1px solid rgba(0,0,0,.28);box-shadow:inset 0 0 0 1px rgba(255,255,255,.35);display:block}
 .cat{font-size:12px;color:var(--muted)}
 .name{font-size:14px;font-weight:600;line-height:1.45;text-decoration:none;
   display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
@@ -223,15 +223,12 @@ function card(p) {
   if (p.colors && p.colors.length) {
     var colors = el("div", "colors");
     colors.setAttribute("aria-label", p.colors.length + " 種顏色");
-    p.colors.slice(0, 8).forEach(function (src) {
+    p.colors.forEach(function (src) {
       var dot = document.createElement("img");
       dot.src = src; dot.alt = ""; dot.loading = "lazy";
       dot.onerror = function () { dot.remove(); };
       colors.appendChild(dot);
     });
-    if (p.colors.length > 8) {
-      colors.appendChild(el("span", "morecolors", "+" + (p.colors.length - 8)));
-    }
     body.appendChild(colors);
   }
   body.appendChild(el("div", "cat", p.category || ""));

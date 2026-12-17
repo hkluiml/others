@@ -238,8 +238,14 @@ def normalize(brand_cfg, category_label, item):
 
     # Official colour-chip images, shown as dots on each card like the
     # stores' own listing pages (patterned fabrics get patterned chips).
+    # Derive chips from colorPic (one entry per colour in colorNums)
+    # because chipPic occasionally omits a colour.
     colors = []
-    for chip in item.get("chipPic") or []:
+    chip_paths = [
+        str(pic).replace("/sku/225/", "/chip/22/")
+        for pic in (item.get("colorPic") or [])
+    ] or list(item.get("chipPic") or [])
+    for chip in chip_paths:
         chip = str(chip or "").strip()
         if not chip:
             continue
