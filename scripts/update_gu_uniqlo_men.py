@@ -236,6 +236,19 @@ def normalize(brand_cfg, category_label, item):
     else:
         image = ""
 
+    # Official colour-chip images, shown as dots on each card like the
+    # stores' own listing pages (patterned fabrics get patterned chips).
+    colors = []
+    for chip in item.get("chipPic") or []:
+        chip = str(chip or "").strip()
+        if not chip:
+            continue
+        url = chip if chip.startswith("http") else (
+            brand_cfg["image_base"] + "/" + chip.lstrip("/")
+        )
+        if url not in colors:
+            colors.append(url)
+
     return {
         "brand": brand_cfg["brand"],
         "name": name,
@@ -243,6 +256,7 @@ def normalize(brand_cfg, category_label, item):
         "originalPrice": original_price,
         "category": reclassify(name, category_label),
         "image": image,
+        "colors": colors,
         "url": f"{brand_cfg['site_base']}/product-detail.html?productCode={product_code}",
         "sizes": sizes,
         "code": str(item.get("code") or product_code),
